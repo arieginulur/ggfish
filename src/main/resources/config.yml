@@ -1,0 +1,64 @@
+# GGFish Configuration (GukGukCraft Frontier Map)
+# Author: Ardgin
+config-version: 1
+
+database:
+  host: "127.0.0.1"
+  port: 3306
+  name: "ggfish_dev"
+  username: "root"
+  password: ""
+  use-ssl: false
+  pool:
+    maximum-pool-size: 10
+    minimum-idle: 2
+    connection-timeout-ms: 5000
+    max-lifetime-ms: 1800000
+    keepalive-time-ms: 300000
+
+progression:
+  max-level: 50
+  xp-curve:
+    base: 100.0
+    exponent: 1.65
+  out-of-zone-xp-cap:
+    enabled: true
+    max-level-diff: 5
+
+rig:
+  slots:
+    1:
+      required-level: 1
+      unlock-cost: 0.0
+    2:
+      required-level: 10
+      unlock-cost: 5000.0
+    3:
+      required-level: 20
+      unlock-cost: 15000.0
+    4:
+      required-level: 30
+      unlock-cost: 35000.0
+  wear:
+    base-wear: 0.9
+    tier-factors:
+      YOUNG: 0.8
+      COMMON: 1.0
+      TROPHY: 1.35
+      UNIQUE: 1.75
+    mismatch-factors:
+      BALANCED: 1.0
+      MISMATCHED: 1.4
+      RISKY: 2.0
+  line-snap:
+    overload-grace-seconds: 0.7
+    low-durability-warn-pct: 20.0
+
+harbour-demand:
+  timezone: "Asia/Jakarta"
+  bonus-multiplier: 1.15
+  daily-quota-per-harbour: 15
+
+discord-webhooks:
+  broadcast-url: ""
+  staff-alerts-url: ""
