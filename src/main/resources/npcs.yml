@@ -1,0 +1,25 @@
+# GGFish Frontier Map Harbours (P1–P8) untuk NPC Fish Merchant Daily Harbour Demand
+# Gunakan pada NPC plugin apa pun (Citizens, FancyNpcs, ZNPCsPlus, MythicMobs NPC):
+#   /ggfish open tackle %player% P1
+#   /ggfish open merchant %player% P1
+#   /ggfish open trophy %player% P1
+harbours:
+  P1:
+    display-name: "<green>Spawn Harbour (P1)</green>"
+    demand-species-count: 2
+    demand-pool-zones: ["home_great_lake", "deepwood_rivers"]
+
+  P2:
+    display-name: "<aqua>Coastal Bay Pier (P2)</aqua>"
+    demand-species-count: 3
+    demand-pool-zones: ["coastal_bay", "deepwood_rivers"]
+
+  P5:
+    display-name: "<dark_green>Mirefen Harbour (P5)</dark_green>"
+    demand-species-count: 3
+    demand-pool-zones: ["mirefen_sunken_ruins", "deepwood_rivers", "coastal_bay"]
+
+  P8:
+    display-name: "<dark_blue>Deep Sea Outpost (P8)</dark_blue>"
+    demand-species-count: 3
+    demand-pool-zones: ["deep_open_sea", "coastal_bay"]

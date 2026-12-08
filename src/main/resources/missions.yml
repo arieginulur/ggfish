@@ -1,0 +1,210 @@
+# GGFish Zone Missions — Batch 2 Production (12 Misi Progresif lintas 5 Zona)
+missions:
+  # --- Home Island (Lv 1–7) ---
+  home_first_catch:
+    zone: "home_great_lake"
+    display-name: "<green>Pemanasan Home Island</green>"
+    description:
+      - "<gray>Tangkap <white>3 ekor ikan</white> apa saja"
+      - "<gray>untuk membiasakan diri dengan Alat Pancing."
+    objective:
+      type: CATCH_FISH
+      fish-id: ""
+      min-tier: YOUNG
+      required-zone: ""
+      amount: 3
+    rewards:
+      fishing-xp: 120
+      money: 250.0
+      unlock-badge: "frontier_rookie"
+
+  home_carp_harvest:
+    zone: "home_great_lake"
+    display-name: "<yellow>Panen Mas Great Lake</yellow>"
+    description:
+      - "<gray>Tangkap <white>5 Common Carp</white> di perairan"
+      - "<gray><green>Home Island — Great Lake</green>."
+    objective:
+      type: CATCH_FISH
+      fish-id: "common_carp"
+      min-tier: COMMON
+      required-zone: "home_great_lake"
+      amount: 5
+    rewards:
+      fishing-xp: 280
+      money: 650.0
+      unlock-badge: ""
+
+  home_golden_carp:
+    zone: "home_great_lake"
+    display-name: "<gold>Legenda Ikan Mas Emas</gold>"
+    description:
+      - "<gray>Tangkap <white>1 Trophy/Unique Golden Carp</white>"
+      - "<gray>di danau tenang <green>Home Island</green>."
+    objective:
+      type: CATCH_FISH
+      fish-id: "golden_carp"
+      min-tier: TROPHY
+      required-zone: "home_great_lake"
+      amount: 1
+    rewards:
+      fishing-xp: 450
+      money: 1200.0
+      unlock-badge: ""
+
+  # --- Deepwood Rivers (Lv 5–18) ---
+  home_catfish_hunter:
+    zone: "deepwood_rivers"
+    display-name: "<aqua>Pemburu Dasar Sungai</aqua>"
+    description:
+      - "<gray>Tangkap <white>3 Channel Catfish</white> di perairan"
+      - "<gray>sungai sedang hingga dalam."
+    objective:
+      type: CATCH_FISH
+      fish-id: "channel_catfish"
+      min-tier: YOUNG
+      required-zone: ""
+      amount: 3
+    rewards:
+      fishing-xp: 320
+      money: 750.0
+      unlock-badge: "river_veteran"
+
+  deepwood_salmon_run:
+    zone: "deepwood_rivers"
+    display-name: "<#fb923c>Migrasi Chinook Salmon</#fb923c>"
+    description:
+      - "<gray>Tangkap <white>4 Chinook Salmon</white> di sungai"
+      - "<gray><dark_green>Deepwood — Forest Rivers</dark_green>."
+    objective:
+      type: CATCH_FISH
+      fish-id: "chinook_salmon"
+      min-tier: COMMON
+      required-zone: "deepwood_rivers"
+      amount: 4
+    rewards:
+      fishing-xp: 620
+      money: 1650.0
+      unlock-badge: ""
+
+  deepwood_sturgeon_king:
+    zone: "deepwood_rivers"
+    display-name: "<aqua>Raja Purba Deepwood</aqua>"
+    description:
+      - "<gray>Taklukkan <gold>1 Trophy/Unique River Sturgeon</gold>"
+      - "<gray>di arus dalam <dark_green>Deepwood</dark_green>."
+    objective:
+      type: CATCH_FISH
+      fish-id: "river_sturgeon"
+      min-tier: TROPHY
+      required-zone: "deepwood_rivers"
+      amount: 1
+    rewards:
+      fishing-xp: 980
+      money: 2800.0
+      unlock-badge: ""
+
+  # --- Coastal Bay (Lv 10–22) ---
+  coastal_reef_patrol:
+    zone: "coastal_bay"
+    display-name: "<aqua>Patroli Karang Coastal Bay</aqua>"
+    description:
+      - "<gray>Tangkap <white>5 ikan apa saja</white> di perairan"
+      - "<gray><aqua>Coastal Bay — Coral Shores</aqua>."
+    objective:
+      type: CATCH_FISH
+      fish-id: ""
+      min-tier: COMMON
+      required-zone: "coastal_bay"
+      amount: 5
+    rewards:
+      fishing-xp: 550
+      money: 1400.0
+      unlock-badge: "coastal_angler"
+
+  coastal_barracuda_strike:
+    zone: "coastal_bay"
+    display-name: "<#38bdf8>Sambaran Great Barracuda</#38bdf8>"
+    description:
+      - "<gray>Tangkap <white>3 Great Barracuda</white> (minimal Common)"
+      - "<gray>di perairan <aqua>Coastal Bay</aqua>."
+    objective:
+      type: CATCH_FISH
+      fish-id: "barracuda"
+      min-tier: COMMON
+      required-zone: "coastal_bay"
+      amount: 3
+    rewards:
+      fishing-xp: 850
+      money: 2400.0
+      unlock-badge: ""
+
+  # --- Mirefen Sunken Ruins (Lv 22–34) ---
+  mirefen_apex_hunter:
+    zone: "mirefen_sunken_ruins"
+    display-name: "<dark_green>Apex of Sunken Ruins</dark_green>"
+    description:
+      - "<gray>Tangkap 1 <gold>Trophy/Unique Arapaima</gold>"
+      - "<gray>di perairan sekitar <white>Sunken Ruins (D4)</white>."
+    objective:
+      type: CATCH_FISH
+      fish-id: "arapaima"
+      min-tier: TROPHY
+      required-zone: "mirefen_sunken_ruins"
+      amount: 1
+    rewards:
+      fishing-xp: 1400
+      money: 4200.0
+      unlock-badge: "mirefen_master"
+
+  mirefen_tiger_duel:
+    zone: "mirefen_sunken_ruins"
+    display-name: "<red>Duel Goliath Tigerfish</red>"
+    description:
+      - "<gray>Tangkap <white>2 Goliath Tigerfish</white> di rawa"
+      - "<gray><dark_green>Mirefen — Sunken Ruins</dark_green>."
+    objective:
+      type: CATCH_FISH
+      fish-id: "goliath_tigerfish"
+      min-tier: COMMON
+      required-zone: "mirefen_sunken_ruins"
+      amount: 2
+    rewards:
+      fishing-xp: 1750
+      money: 5200.0
+      unlock-badge: "jungle_predator"
+
+  # --- Deep Open Sea (Lv 20–45) ---
+  deep_sea_marlin_trial:
+    zone: "deep_open_sea"
+    display-name: "<blue>Ujian Samudra Lepas</blue>"
+    description:
+      - "<gray>Tangkap <white>2 Blue Marlin</white> di perairan"
+      - "<gray><dark_blue>Deep Open Sea</dark_blue>."
+    objective:
+      type: CATCH_FISH
+      fish-id: "blue_marlin"
+      min-tier: COMMON
+      required-zone: "deep_open_sea"
+      amount: 2
+    rewards:
+      fishing-xp: 2100
+      money: 6800.0
+      unlock-badge: "deep_sea_legend"
+
+  deep_sea_bluefin_sovereign:
+    zone: "deep_open_sea"
+    display-name: "<gold><bold>Penguasa Bluefin Tuna</bold></gold>"
+    description:
+      - "<gray>Tangkap <gold>1 Trophy/Unique Bluefin Tuna</gold>"
+      - "<gray>di kedalaman <dark_blue>Deep Open Sea</dark_blue>."
+    objective:
+      type: CATCH_FISH
+      fish-id: "bluefin_tuna"
+      min-tier: TROPHY
+      required-zone: "deep_open_sea"
+      amount: 1
+    rewards:
+      fishing-xp: 3500
+      money: 12000.0
+      unlock-badge: "frontier_sovereign"

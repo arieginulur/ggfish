@@ -6,7 +6,7 @@ plugins {
 }
 
 group = "id.gukgukcraft.ggfish"
-version = "0.1.0-SNAPSHOT"
+version = "1.0.0"
 description = "Realistic tactical custom fishing plugin for GukGukCraft Frontier Map (Java & Bedrock)."
 
 java {
@@ -21,11 +21,13 @@ repositories {
     maven("https://repo.papermc.io/repository/maven-public/")
     maven("https://repo.opencollab.dev/main/")
     maven("https://maven.devs.beer/")
+    maven("https://repo.extendedclip.com/releases/")
 }
 
 dependencies {
     // Target Server API (Purpur 1.21.11)
     compileOnly("org.purpurmc.purpur:purpur-api:1.21.11-R0.1-SNAPSHOT")
+    compileOnly("me.clip:placeholderapi:2.11.6")
 
     // Core Shaded Libraries
     implementation("com.zaxxer:HikariCP:6.2.1")
@@ -52,7 +54,7 @@ tasks {
     }
 
     named<ShadowJar>("shadowJar") {
-        archiveBaseName.set("GGFish")
+        archiveBaseName.set("GukGukCraft-CustomFishing")
         archiveClassifier.set("")
         mergeServiceFiles()
 

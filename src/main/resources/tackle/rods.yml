@@ -1,0 +1,161 @@
+# GGFish Rods — Batch 2 Production Catalog (Permanen & Soulbound di Rod Locker)
+rods:
+  bamboo_river_rod:
+    display-name: "<yellow>Bamboo River Rod</yellow>"
+    item-ref: "itemsadder:ggfish:rod_bamboo"
+    fallback: "minecraft:fishing_rod"
+    required-level: 1
+    price: 250.0
+    zone-affinity: FRESHWATER
+    stats:
+      max-weight-kg: 5.0
+      recommended-line-min-kg: 1.5
+      recommended-line-max-kg: 5.0
+      control: 1.0
+      base-luck: 0.0
+    max-durability: 100.0
+    repair-cost-per-point: 0.45
+
+  willow_creek_rod:
+    display-name: "<green>Willow Creek Rod</green>"
+    item-ref: "itemsadder:ggfish:rod_willow"
+    fallback: "minecraft:fishing_rod"
+    required-level: 4
+    price: 950.0
+    zone-affinity: FRESHWATER
+    stats:
+      max-weight-kg: 8.5
+      recommended-line-min-kg: 3.0
+      recommended-line-max-kg: 8.5
+      control: 1.04
+      base-luck: 2.5
+    max-durability: 100.0
+    repair-cost-per-point: 1.6
+
+  coastal_carbon_rod:
+    display-name: "<aqua>Coastal Carbon Rod</aqua>"
+    item-ref: "itemsadder:ggfish:rod_coastal"
+    fallback: "minecraft:fishing_rod"
+    required-level: 8
+    price: 2400.0
+    zone-affinity: SALTWATER
+    stats:
+      max-weight-kg: 16.0
+      recommended-line-min-kg: 4.0
+      recommended-line-max-kg: 16.0
+      control: 1.08
+      base-luck: 5.0
+    max-durability: 100.0
+    repair-cost-per-point: 5.0
+
+  deepwood_hunter_rod:
+    display-name: "<dark_green>Deepwood Hunter Rod</dark_green>"
+    item-ref: "itemsadder:ggfish:rod_deepwood"
+    fallback: "minecraft:fishing_rod"
+    required-level: 12
+    price: 4600.0
+    zone-affinity: FRESHWATER
+    stats:
+      max-weight-kg: 22.0
+      recommended-line-min-kg: 8.0
+      recommended-line-max-kg: 22.0
+      control: 1.11
+      base-luck: 7.0
+    max-durability: 100.0
+    repair-cost-per-point: 8.5
+
+  reef_striker_rod:
+    display-name: "<#38bdf8>Reef Striker Rod</#38bdf8>"
+    item-ref: "itemsadder:ggfish:rod_reef"
+    fallback: "minecraft:fishing_rod"
+    required-level: 16
+    price: 8200.0
+    zone-affinity: SALTWATER
+    stats:
+      max-weight-kg: 30.0
+      recommended-line-min-kg: 12.0
+      recommended-line-max-kg: 30.0
+      control: 1.13
+      base-luck: 9.0
+    max-durability: 100.0
+    repair-cost-per-point: 13.0
+
+  offshore_marlin_rod:
+    display-name: "<blue>Offshore Marlin Rod</blue>"
+    item-ref: "itemsadder:ggfish:rod_offshore"
+    fallback: "minecraft:fishing_rod"
+    required-level: 20
+    price: 13500.0
+    zone-affinity: SALTWATER
+    stats:
+      max-weight-kg: 42.0
+      recommended-line-min-kg: 15.0
+      recommended-line-max-kg: 42.0
+      control: 1.15
+      base-luck: 11.0
+    max-durability: 100.0
+    repair-cost-per-point: 19.0
+
+  mirefen_heavy_rod:
+    display-name: "<dark_green>Mirefen Jungle Heavy Rod</dark_green>"
+    item-ref: "itemsadder:ggfish:rod_mirefen"
+    fallback: "minecraft:fishing_rod"
+    required-level: 25
+    price: 18500.0
+    zone-affinity: FRESHWATER
+    stats:
+      max-weight-kg: 48.0
+      recommended-line-min-kg: 18.0
+      recommended-line-max-kg: 48.0
+      control: 1.17
+      base-luck: 13.0
+    max-durability: 100.0
+    repair-cost-per-point: 25.0
+
+  abyssal_carbon_rod:
+    display-name: "<dark_purple>Abyssal Carbon Rod</dark_purple>"
+    item-ref: "itemsadder:ggfish:rod_abyssal"
+    fallback: "minecraft:fishing_rod"
+    required-level: 30
+    price: 29000.0
+    zone-affinity: ANY
+    stats:
+      max-weight-kg: 65.0
+      recommended-line-min-kg: 25.0
+      recommended-line-max-kg: 65.0
+      control: 1.20
+      base-luck: 15.5
+    max-durability: 100.0
+    repair-cost-per-point: 34.0
+
+  deep_sea_leviathan_rod:
+    display-name: "<dark_aqua><bold>Deep Sea Leviathan Rod</bold></dark_aqua>"
+    item-ref: "itemsadder:ggfish:rod_leviathan"
+    fallback: "minecraft:fishing_rod"
+    required-level: 35
+    price: 42000.0
+    zone-affinity: SALTWATER
+    stats:
+      max-weight-kg: 85.0
+      recommended-line-min-kg: 35.0
+      recommended-line-max-kg: 85.0
+      control: 1.23
+      base-luck: 18.0
+    max-durability: 100.0
+    repair-cost-per-point: 45.0
+
+  frontier_sovereign_rod:
+    display-name: "<gold><bold>Frontier Sovereign Rod</bold></gold>"
+    item-ref: "itemsadder:ggfish:rod_sovereign"
+    fallback: "minecraft:fishing_rod"
+    required-level: 42
+    price: 68000.0
+    zone-affinity: ANY
+    stats:
+      max-weight-kg: 120.0
+      recommended-line-min-kg: 50.0
+      recommended-line-max-kg: 120.0
+      control: 1.28
+      base-luck: 22.0
+    max-durability: 100.0
+    repair-cost-per-point: 65.0

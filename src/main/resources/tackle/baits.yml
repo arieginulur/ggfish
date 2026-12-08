@@ -1,0 +1,91 @@
+# GGFish Baits — Batch 2 Production Catalog (disimpan di Bait Bag & auto-refill)
+baits:
+  earthworm:
+    display-name: "<green>Earthworm</green>"
+    item-ref: "itemsadder:ggfish:bait_worm"
+    fallback: "minecraft:brown_dye"
+    required-level: 1
+    price: 10.0
+    lure-speed-bonus: 1.10
+    attracted-tags: ["FRESHWATER_COMMON", "BOTTOM_FEEDER", "TROUT"]
+
+  bread_dough:
+    display-name: "<yellow>Dough Ball</yellow>"
+    item-ref: "itemsadder:ggfish:bait_bread"
+    fallback: "minecraft:bread"
+    required-level: 3
+    price: 12.0
+    lure-speed-bonus: 1.15
+    attracted-tags: ["FRESHWATER_COMMON", "CARP", "PEACEFUL"]
+
+  field_cricket:
+    display-name: "<#a3e635>Field Cricket</#a3e635>"
+    item-ref: "itemsadder:ggfish:bait_cricket"
+    fallback: "minecraft:melon_seeds"
+    required-level: 5
+    price: 22.0
+    lure-speed-bonus: 1.18
+    attracted-tags: ["TROUT", "BASS", "SURFACE_HUNTER", "FRESHWATER_COMMON"]
+
+  large_minnow:
+    display-name: "<aqua>Large Minnow</aqua>"
+    item-ref: "itemsadder:ggfish:bait_minnow"
+    fallback: "minecraft:cod"
+    required-level: 9
+    price: 55.0
+    lure-speed-bonus: 1.25
+    attracted-tags: ["PREDATOR", "BASS", "PIKE", "JUNGLE_MONSTER"]
+
+  fresh_shrimp:
+    display-name: "<#fb923c>Fresh Shrimp</#fb923c>"
+    item-ref: "itemsadder:ggfish:bait_shrimp"
+    fallback: "minecraft:salmon"
+    required-level: 12
+    price: 62.0
+    lure-speed-bonus: 1.26
+    attracted-tags: ["COASTAL", "SALTWATER_COMMON", "BOTTOM_FEEDER"]
+
+  swamp_leech:
+    display-name: "<dark_green>Swamp Leech</dark_green>"
+    item-ref: "itemsadder:ggfish:bait_leech"
+    fallback: "minecraft:black_dye"
+    required-level: 15
+    price: 70.0
+    lure-speed-bonus: 1.27
+    attracted-tags: ["JUNGLE_MONSTER", "BOTTOM_FEEDER", "CATFISH", "PREDATOR"]
+
+  cut_squid:
+    display-name: "<light_purple>Cut Squid</light_purple>"
+    item-ref: "itemsadder:ggfish:bait_squid"
+    fallback: "minecraft:glow_ink_sac"
+    required-level: 18
+    price: 75.0
+    lure-speed-bonus: 1.28
+    attracted-tags: ["SALTWATER_COMMON", "COASTAL", "DEEP_SEA", "PREDATOR", "APEX_SHARK"]
+
+  blue_crab:
+    display-name: "<blue>Blue Crab</blue>"
+    item-ref: "itemsadder:ggfish:bait_crab"
+    fallback: "minecraft:nautilus_shell"
+    required-level: 22
+    price: 110.0
+    lure-speed-bonus: 1.32
+    attracted-tags: ["COASTAL", "BOTTOM_FEEDER", "DEEP_SEA", "REEF"]
+
+  live_mullet:
+    display-name: "<#38bdf8>Live Mullet</#38bdf8>"
+    item-ref: "itemsadder:ggfish:bait_mullet"
+    fallback: "minecraft:cod"
+    required-level: 26
+    price: 145.0
+    lure-speed-bonus: 1.35
+    attracted-tags: ["DEEP_SEA", "MARLIN", "TUNA", "PREDATOR", "COASTAL"]
+
+  shark_chum:
+    display-name: "<red><bold>Shark Chum</bold></red>"
+    item-ref: "itemsadder:ggfish:bait_chum"
+    fallback: "minecraft:rotten_flesh"
+    required-level: 30
+    price: 180.0
+    lure-speed-bonus: 1.40
+    attracted-tags: ["APEX_SHARK", "DEEP_SEA", "PREDATOR", "EVENT_RARE"]

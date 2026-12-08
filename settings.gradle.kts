@@ -1,1 +1,1 @@
-rootProject.name = "GGFish"
+rootProject.name = "GukGukCraft-CustomFishing"

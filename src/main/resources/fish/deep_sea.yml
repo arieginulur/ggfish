@@ -1,0 +1,234 @@
+# GGFish Species — Deep Open Sea (8 Spesies Natural, Lv 20–45)
+fish:
+  red_snapper:
+    display-name: "<red>Red Snapper</red>"
+    item-ref: "itemsadder:ggfish:fish_red_snapper"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["SALTWATER_COMMON", "COASTAL", "PREDATOR"]
+    base-weight: 38
+    min-weight-kg: 0.8
+    max-weight-kg: 7.0
+    length-cm-per-kg: 11.0
+    base-price-per-kg: 28.0
+    base-xp: 48
+    nature: STEADY
+    minigame:
+      difficulty: 1.02
+      base-tension-pull: 1.00
+    conditions:
+      zones: ["coastal_bay", "deep_open_sea"]
+      water-types: ["SALTWATER"]
+      depth-layers: ["SHALLOW", "MID", "DEEP"]
+      min-depth: 2
+      peak-hours: ["05:00-09:00", "16:00-20:00"]
+      preferred-weathers: ["CLEAR", "RAIN"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 220.0
+
+  mahi_mahi:
+    display-name: "<#22c55e>Dorado Mahi-Mahi</#22c55e>"
+    item-ref: "itemsadder:ggfish:fish_mahi_mahi"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["DEEP_SEA", "PREDATOR", "SURFACE_HUNTER"]
+    base-weight: 28
+    min-weight-kg: 4.5
+    max-weight-kg: 26.0
+    length-cm-per-kg: 6.2
+    base-price-per-kg: 44.0
+    base-xp: 140
+    nature: ERRATIC
+    minigame:
+      difficulty: 1.36
+      base-tension-pull: 1.28
+    conditions:
+      zones: ["deep_open_sea"]
+      water-types: ["SALTWATER"]
+      depth-layers: ["SHALLOW", "MID"]
+      min-depth: 10
+      peak-hours: ["06:00-11:00", "15:00-19:00"]
+      preferred-weathers: ["CLEAR"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 480.0
+
+  giant_trevally:
+    display-name: "<#cbd5e1>Giant Trevally</#cbd5e1>"
+    item-ref: "itemsadder:ggfish:fish_giant_trevally"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["DEEP_SEA", "COASTAL", "PREDATOR"]
+    base-weight: 22
+    min-weight-kg: 8.0
+    max-weight-kg: 46.0
+    length-cm-per-kg: 4.4
+    base-price-per-kg: 48.0
+    base-xp: 172
+    nature: AGGRESSIVE
+    minigame:
+      difficulty: 1.44
+      base-tension-pull: 1.36
+    conditions:
+      zones: ["deep_open_sea", "coastal_bay"]
+      water-types: ["SALTWATER"]
+      depth-layers: ["MID", "DEEP"]
+      min-depth: 8
+      peak-hours: ["05:00-09:00", "17:00-21:00"]
+      preferred-weathers: ["CLEAR", "RAIN"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 560.0
+
+  yellowfin_tuna:
+    display-name: "<blue>Yellowfin Tuna</blue>"
+    item-ref: "itemsadder:ggfish:fish_yellowfin_tuna"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["PREDATOR", "DEEP_SEA", "TUNA"]
+    base-weight: 20
+    min-weight-kg: 12.0
+    max-weight-kg: 65.0
+    length-cm-per-kg: 3.1
+    base-price-per-kg: 52.0
+    base-xp: 195
+    nature: AGGRESSIVE
+    minigame:
+      difficulty: 1.48
+      base-tension-pull: 1.38
+    conditions:
+      zones: ["deep_open_sea"]
+      water-types: ["SALTWATER"]
+      depth-layers: ["MID", "DEEP"]
+      min-depth: 10
+      peak-hours: ["04:00-08:00", "17:00-21:00"]
+      preferred-weathers: ["CLEAR", "RAIN"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 620.0
+
+  sailfish:
+    display-name: "<#60a5fa>Atlantic Sailfish</#60a5fa>"
+    item-ref: "itemsadder:ggfish:fish_sailfish"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["DEEP_SEA", "PREDATOR", "MARLIN", "SURFACE_HUNTER"]
+    base-weight: 15
+    min-weight-kg: 16.0
+    max-weight-kg: 72.0
+    length-cm-per-kg: 3.6
+    base-price-per-kg: 58.0
+    base-xp: 235
+    nature: ERRATIC
+    minigame:
+      difficulty: 1.56
+      base-tension-pull: 1.44
+    conditions:
+      zones: ["deep_open_sea"]
+      water-types: ["SALTWATER"]
+      depth-layers: ["SHALLOW", "MID"]
+      min-depth: 12
+      peak-hours: ["06:00-10:00", "15:30-19:00"]
+      preferred-weathers: ["CLEAR"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 740.0
+
+  swordfish:
+    display-name: "<#818cf8>Broadbill Swordfish</#818cf8>"
+    item-ref: "itemsadder:ggfish:fish_swordfish"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["DEEP_SEA", "PREDATOR", "MARLIN"]
+    base-weight: 12
+    min-weight-kg: 22.0
+    max-weight-kg: 92.0
+    length-cm-per-kg: 3.0
+    base-price-per-kg: 62.0
+    base-xp: 265
+    nature: AGGRESSIVE
+    minigame:
+      difficulty: 1.62
+      base-tension-pull: 1.50
+    conditions:
+      zones: ["deep_open_sea"]
+      water-types: ["SALTWATER"]
+      depth-layers: ["DEEP"]
+      min-depth: 14
+      peak-hours: ["20:00-23:59", "00:00-05:00"]
+      preferred-weathers: ["RAIN", "STORM"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 820.0
+
+  blue_marlin:
+    display-name: "<aqua>Blue Marlin</aqua>"
+    item-ref: "itemsadder:ggfish:fish_blue_marlin"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["PREDATOR", "DEEP_SEA", "MARLIN"]
+    base-weight: 10
+    min-weight-kg: 25.0
+    max-weight-kg: 105.0
+    length-cm-per-kg: 2.6
+    base-price-per-kg: 65.0
+    base-xp: 285
+    nature: AGGRESSIVE
+    minigame:
+      difficulty: 1.66
+      base-tension-pull: 1.54
+    conditions:
+      zones: ["deep_open_sea"]
+      water-types: ["SALTWATER"]
+      depth-layers: ["MID", "DEEP"]
+      min-depth: 13
+      peak-hours: ["05:00-09:00", "15:00-19:00"]
+      preferred-weathers: ["CLEAR", "STORM"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 880.0
+
+  bluefin_tuna:
+    display-name: "<gold><bold>Giant Bluefin Tuna</bold></gold>"
+    item-ref: "itemsadder:ggfish:fish_bluefin_tuna"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["PREDATOR", "DEEP_SEA", "TUNA"]
+    base-weight: 6
+    min-weight-kg: 38.0
+    max-weight-kg: 135.0
+    length-cm-per-kg: 2.1
+    base-price-per-kg: 76.0
+    base-xp: 360
+    nature: HEAVY
+    minigame:
+      difficulty: 1.74
+      base-tension-pull: 1.60
+    conditions:
+      zones: ["deep_open_sea"]
+      water-types: ["SALTWATER"]
+      depth-layers: ["DEEP"]
+      min-depth: 16
+      peak-hours: ["04:00-07:30", "18:00-21:30"]
+      preferred-weathers: ["RAIN", "STORM"]
+      min-rod-load-kg: 30.0
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 1100.0

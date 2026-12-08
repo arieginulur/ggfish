@@ -1,0 +1,233 @@
+# GGFish Species — Coastal Bay: Coral Shores (8 Spesies Natural, Lv 10–22)
+fish:
+  sea_bass:
+    display-name: "<gray>European Sea Bass</gray>"
+    item-ref: "itemsadder:ggfish:fish_sea_bass"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["COASTAL", "SALTWATER_COMMON", "PREDATOR"]
+    base-weight: 42
+    min-weight-kg: 0.8
+    max-weight-kg: 7.5
+    length-cm-per-kg: 10.5
+    base-price-per-kg: 29.0
+    base-xp: 58
+    nature: STEADY
+    minigame:
+      difficulty: 1.10
+      base-tension-pull: 1.05
+    conditions:
+      zones: ["coastal_bay"]
+      water-types: ["SALTWATER"]
+      depth-layers: ["SHALLOW", "MID"]
+      min-depth: 2
+      peak-hours: ["05:00-09:00", "16:00-20:00"]
+      preferred-weathers: ["CLEAR", "RAIN"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 260.0
+
+  atlantic_mackerel:
+    display-name: "<aqua>Atlantic Mackerel</aqua>"
+    item-ref: "itemsadder:ggfish:fish_mackerel"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["COASTAL", "SALTWATER_COMMON", "SURFACE_HUNTER"]
+    base-weight: 46
+    min-weight-kg: 0.4
+    max-weight-kg: 3.2
+    length-cm-per-kg: 16.0
+    base-price-per-kg: 26.0
+    base-xp: 44
+    nature: ERRATIC
+    minigame:
+      difficulty: 1.02
+      base-tension-pull: 0.96
+    conditions:
+      zones: ["coastal_bay", "deep_open_sea"]
+      water-types: ["SALTWATER"]
+      depth-layers: ["SHALLOW", "MID"]
+      min-depth: 2
+      peak-hours: ["06:00-11:00", "15:00-19:00"]
+      preferred-weathers: ["CLEAR"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 210.0
+
+  coastal_flounder:
+    display-name: "<#d6d3d1>Sand Flounder</#d6d3d1>"
+    item-ref: "itemsadder:ggfish:fish_flounder"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["COASTAL", "BOTTOM_FEEDER", "SALTWATER_COMMON"]
+    base-weight: 34
+    min-weight-kg: 0.7
+    max-weight-kg: 6.2
+    length-cm-per-kg: 11.0
+    base-price-per-kg: 31.0
+    base-xp: 56
+    nature: HEAVY
+    minigame:
+      difficulty: 1.08
+      base-tension-pull: 1.06
+    conditions:
+      zones: ["coastal_bay"]
+      water-types: ["SALTWATER"]
+      depth-layers: ["DEEP"]
+      min-depth: 3
+      peak-hours: ["07:00-12:00", "18:00-22:00"]
+      preferred-weathers: ["CLEAR", "RAIN"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 260.0
+
+  barramundi:
+    display-name: "<#38bdf8>Silver Barramundi</#38bdf8>"
+    item-ref: "itemsadder:ggfish:fish_barramundi"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["COASTAL", "PREDATOR", "REEF"]
+    base-weight: 26
+    min-weight-kg: 2.0
+    max-weight-kg: 18.0
+    length-cm-per-kg: 7.5
+    base-price-per-kg: 35.0
+    base-xp: 92
+    nature: AGGRESSIVE
+    minigame:
+      difficulty: 1.24
+      base-tension-pull: 1.18
+    conditions:
+      zones: ["coastal_bay"]
+      water-types: ["SALTWATER"]
+      depth-layers: ["SHALLOW", "MID"]
+      min-depth: 3
+      peak-hours: ["05:00-08:30", "17:00-21:00"]
+      preferred-weathers: ["CLEAR", "RAIN"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 360.0
+
+  coral_grouper:
+    display-name: "<#f97316>Coral Reef Grouper</#f97316>"
+    item-ref: "itemsadder:ggfish:fish_grouper"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["COASTAL", "REEF", "BOTTOM_FEEDER"]
+    base-weight: 22
+    min-weight-kg: 3.5
+    max-weight-kg: 26.0
+    length-cm-per-kg: 5.5
+    base-price-per-kg: 39.0
+    base-xp: 118
+    nature: HEAVY
+    minigame:
+      difficulty: 1.30
+      base-tension-pull: 1.26
+    conditions:
+      zones: ["coastal_bay"]
+      water-types: ["SALTWATER"]
+      depth-layers: ["MID", "DEEP"]
+      min-depth: 4
+      peak-hours: ["06:00-10:00", "17:00-21:00"]
+      preferred-weathers: ["CLEAR", "RAIN"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 420.0
+
+  barracuda:
+    display-name: "<white>Great Barracuda</white>"
+    item-ref: "itemsadder:ggfish:fish_barracuda"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["COASTAL", "PREDATOR", "SURFACE_HUNTER"]
+    base-weight: 18
+    min-weight-kg: 3.0
+    max-weight-kg: 24.0
+    length-cm-per-kg: 7.2
+    base-price-per-kg: 41.0
+    base-xp: 125
+    nature: ERRATIC
+    minigame:
+      difficulty: 1.34
+      base-tension-pull: 1.24
+    conditions:
+      zones: ["coastal_bay", "deep_open_sea"]
+      water-types: ["SALTWATER"]
+      depth-layers: ["SHALLOW", "MID"]
+      min-depth: 4
+      peak-hours: ["07:00-12:00", "15:00-18:30"]
+      preferred-weathers: ["CLEAR"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 440.0
+
+  silver_tarpon:
+    display-name: "<#e2e8f0>Silver King Tarpon</#e2e8f0>"
+    item-ref: "itemsadder:ggfish:fish_tarpon"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["COASTAL", "PREDATOR", "SURFACE_HUNTER"]
+    base-weight: 13
+    min-weight-kg: 8.0
+    max-weight-kg: 42.0
+    length-cm-per-kg: 4.8
+    base-price-per-kg: 46.0
+    base-xp: 165
+    nature: AGGRESSIVE
+    minigame:
+      difficulty: 1.42
+      base-tension-pull: 1.34
+    conditions:
+      zones: ["coastal_bay"]
+      water-types: ["SALTWATER"]
+      depth-layers: ["SHALLOW", "MID"]
+      min-depth: 4
+      peak-hours: ["04:30-08:00", "17:30-21:30"]
+      preferred-weathers: ["CLEAR", "RAIN"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 520.0
+
+  blacktip_shark:
+    display-name: "<dark_gray><bold>Blacktip Reef Shark</bold></dark_gray>"
+    item-ref: "itemsadder:ggfish:fish_blacktip_shark"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["COASTAL", "PREDATOR", "APEX_SHARK", "REEF"]
+    base-weight: 8
+    min-weight-kg: 12.0
+    max-weight-kg: 52.0
+    length-cm-per-kg: 4.0
+    base-price-per-kg: 52.0
+    base-xp: 195
+    nature: AGGRESSIVE
+    minigame:
+      difficulty: 1.50
+      base-tension-pull: 1.42
+    conditions:
+      zones: ["coastal_bay"]
+      water-types: ["SALTWATER"]
+      depth-layers: ["MID", "DEEP"]
+      min-depth: 6
+      peak-hours: ["19:00-23:59", "00:00-05:00"]
+      preferred-weathers: ["RAIN", "STORM"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 620.0

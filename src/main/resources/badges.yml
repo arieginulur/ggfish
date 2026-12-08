@@ -1,0 +1,49 @@
+# GGFish Achievement Badges — Batch 2 Production (8 Badge Prestise, via %ggfish_badge%)
+badges:
+  frontier_rookie:
+    display-text: "<green>⚓ Frontier Angler</green>"
+    description: "Menyelesaikan misi pertama di Home Island."
+    item-ref: "itemsadder:ggfish:ui_profile"
+    fallback: "minecraft:cod"
+
+  river_veteran:
+    display-text: "<aqua>⚓ River Veteran</aqua>"
+    description: "Menaklukkan ikan dasar sungai yang tangguh di Deepwood."
+    item-ref: "itemsadder:ggfish:fish_channel_catfish"
+    fallback: "minecraft:salmon"
+
+  coastal_angler:
+    display-text: "<#38bdf8>⚓ Coastal Angler</#38bdf8>"
+    description: "Penjelajah terumbu karang Coastal Bay."
+    item-ref: "itemsadder:ggfish:fish_barracuda"
+    fallback: "minecraft:tropical_fish"
+
+  mirefen_master:
+    display-text: "<dark_green>⚓ Mirefen Master</dark_green>"
+    description: "Berhasil menangkap Trophy/Unique Arapaima di Sunken Ruins (D4)."
+    item-ref: "itemsadder:ggfish:trophy_plaque"
+    fallback: "minecraft:nautilus_shell"
+
+  jungle_predator:
+    display-text: "<red>⚓ Jungle Apex</red>"
+    description: "Menaklukkan Goliath Tigerfish di rawa purba Mirefen."
+    item-ref: "itemsadder:ggfish:fish_goliath_tigerfish"
+    fallback: "minecraft:salmon"
+
+  deep_sea_legend:
+    display-text: "<blue>⚓ Deep Sea Legend</blue>"
+    description: "Penguasa lautan dalam GukGukCraft Frontier Map."
+    item-ref: "itemsadder:ggfish:fish_blue_marlin"
+    fallback: "minecraft:heart_of_the_sea"
+
+  apex_slayer:
+    display-text: "<dark_red><bold>⚓ Apex Slayer</bold></dark_red>"
+    description: "Pemburu predator laut purba tingkat tertinggi."
+    item-ref: "itemsadder:ggfish:fish_megalodon"
+    fallback: "minecraft:trident"
+
+  frontier_sovereign:
+    display-text: "<gold><bold>★ Frontier Sovereign</bold></gold>"
+    description: "Gelar tertinggi bagi pemancing yang menaklukkan Trophy Bluefin Tuna."
+    item-ref: "itemsadder:ggfish:rod_sovereign"
+    fallback: "minecraft:nether_star"

@@ -1,4 +1,4 @@
-name: GGFish
+name: GukGukCraft-CustomFishing
 version: '${version}'
 main: id.gukgukcraft.ggfish.GGFish
 api-version: '1.21'
@@ -60,3 +60,21 @@ dependencies:
       load: BEFORE
       required: false
       join-classpath: true
+    AuraSkills:
+      load: BEFORE
+      required: false
+      join-classpath: true
+
+permissions:
+  ggfish.use:
+    description: Use GGFish player commands (/fish)
+    default: true
+  ggfish.admin:
+    description: Administer GGFish plugin (/ggfish)
+    default: op
+  ggfish.admin.alerts:
+    description: Receive GGFish anti-macro staff alerts
+    default: op
+  ggfish.antimacro.bypass:
+    description: Bypass automatic GGFish anti-macro checks
+    default: false

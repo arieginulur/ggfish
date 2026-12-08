@@ -1,0 +1,262 @@
+# GGFish Species — Mirefen: Sunken Ruins D4 (9 Spesies Natural, Lv 22–34)
+fish:
+  alligator_gar:
+    display-name: "<dark_green>Alligator Gar</dark_green>"
+    item-ref: "itemsadder:ggfish:fish_alligator_gar"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["PREDATOR", "JUNGLE_MONSTER"]
+    base-weight: 22
+    min-weight-kg: 6.0
+    max-weight-kg: 32.0
+    length-cm-per-kg: 5.5
+    base-price-per-kg: 40.0
+    base-xp: 135
+    nature: AGGRESSIVE
+    minigame:
+      difficulty: 1.34
+      base-tension-pull: 1.26
+    conditions:
+      zones: ["mirefen_sunken_ruins"]
+      water-types: ["FRESHWATER"]
+      depth-layers: ["SHALLOW", "MID"]
+      min-depth: 3
+      peak-hours: ["05:00-09:00", "17:00-21:00"]
+      preferred-weathers: ["CLEAR", "RAIN"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 420.0
+
+  giant_catfish:
+    display-name: "<gray>Giant Mekong Catfish</gray>"
+    item-ref: "itemsadder:ggfish:fish_giant_catfish"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["BOTTOM_FEEDER", "JUNGLE_MONSTER", "CATFISH"]
+    base-weight: 18
+    min-weight-kg: 10.0
+    max-weight-kg: 44.0
+    length-cm-per-kg: 4.5
+    base-price-per-kg: 44.0
+    base-xp: 160
+    nature: HEAVY
+    minigame:
+      difficulty: 1.38
+      base-tension-pull: 1.32
+    conditions:
+      zones: ["mirefen_sunken_ruins"]
+      water-types: ["FRESHWATER"]
+      depth-layers: ["DEEP"]
+      min-depth: 4
+      peak-hours: ["19:00-23:00", "00:00-05:00"]
+      preferred-weathers: ["RAIN", "STORM"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 480.0
+
+  arapaima:
+    display-name: "<gold>Arapaima</gold>"
+    item-ref: "itemsadder:ggfish:fish_arapaima"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["PREDATOR", "JUNGLE_MONSTER"]
+    base-weight: 12
+    min-weight-kg: 12.0
+    max-weight-kg: 52.0
+    length-cm-per-kg: 4.2
+    base-price-per-kg: 48.0
+    base-xp: 185
+    nature: AGGRESSIVE
+    minigame:
+      difficulty: 1.45
+      base-tension-pull: 1.35
+    conditions:
+      zones: ["mirefen_sunken_ruins"]
+      water-types: ["FRESHWATER"]
+      depth-layers: ["MID", "DEEP"]
+      min-depth: 3
+      peak-hours: ["04:00-08:00", "17:00-21:00"]
+      preferred-weathers: ["RAIN", "STORM"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 550.0
+
+  peacock_bass:
+    display-name: "<yellow>Speckled Peacock Bass</yellow>"
+    item-ref: "itemsadder:ggfish:fish_peacock_bass"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["PREDATOR", "BASS", "JUNGLE_MONSTER", "SURFACE_HUNTER"]
+    base-weight: 30
+    min-weight-kg: 2.0
+    max-weight-kg: 13.5
+    length-cm-per-kg: 8.2
+    base-price-per-kg: 38.0
+    base-xp: 105
+    nature: ERRATIC
+    minigame:
+      difficulty: 1.26
+      base-tension-pull: 1.20
+    conditions:
+      zones: ["mirefen_sunken_ruins"]
+      water-types: ["FRESHWATER"]
+      depth-layers: ["SHALLOW", "MID"]
+      min-depth: 2
+      peak-hours: ["06:00-11:00", "15:00-18:30"]
+      preferred-weathers: ["CLEAR"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 380.0
+
+  giant_snakehead:
+    display-name: "<#10b981>Giant Snakehead</#10b981>"
+    item-ref: "itemsadder:ggfish:fish_snakehead"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["PREDATOR", "JUNGLE_MONSTER", "SURFACE_HUNTER"]
+    base-weight: 26
+    min-weight-kg: 3.0
+    max-weight-kg: 18.0
+    length-cm-per-kg: 7.4
+    base-price-per-kg: 41.0
+    base-xp: 122
+    nature: AGGRESSIVE
+    minigame:
+      difficulty: 1.32
+      base-tension-pull: 1.26
+    conditions:
+      zones: ["mirefen_sunken_ruins"]
+      water-types: ["FRESHWATER"]
+      depth-layers: ["SHALLOW", "MID"]
+      min-depth: 2
+      peak-hours: ["05:00-09:00", "16:30-20:00"]
+      preferred-weathers: ["CLEAR", "RAIN"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 410.0
+
+  redtail_catfish:
+    display-name: "<#ef4444>Amazon Redtail Catfish</#ef4444>"
+    item-ref: "itemsadder:ggfish:fish_redtail_catfish"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["BOTTOM_FEEDER", "CATFISH", "JUNGLE_MONSTER"]
+    base-weight: 20
+    min-weight-kg: 8.0
+    max-weight-kg: 38.0
+    length-cm-per-kg: 4.8
+    base-price-per-kg: 45.0
+    base-xp: 155
+    nature: HEAVY
+    minigame:
+      difficulty: 1.38
+      base-tension-pull: 1.34
+    conditions:
+      zones: ["mirefen_sunken_ruins"]
+      water-types: ["FRESHWATER"]
+      depth-layers: ["DEEP"]
+      min-depth: 4
+      peak-hours: ["18:30-23:59", "00:00-05:00"]
+      preferred-weathers: ["RAIN", "STORM"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 490.0
+
+  piraiba_catfish:
+    display-name: "<#a8a29e>Giant Piraiba</#a8a29e>"
+    item-ref: "itemsadder:ggfish:fish_piraiba"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["BOTTOM_FEEDER", "CATFISH", "JUNGLE_MONSTER"]
+    base-weight: 10
+    min-weight-kg: 18.0
+    max-weight-kg: 68.0
+    length-cm-per-kg: 3.6
+    base-price-per-kg: 52.0
+    base-xp: 215
+    nature: HEAVY
+    minigame:
+      difficulty: 1.52
+      base-tension-pull: 1.44
+    conditions:
+      zones: ["mirefen_sunken_ruins"]
+      water-types: ["FRESHWATER"]
+      depth-layers: ["DEEP"]
+      min-depth: 5
+      peak-hours: ["20:00-23:59", "00:00-04:30"]
+      preferred-weathers: ["STORM"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 650.0
+
+  river_bull_shark:
+    display-name: "<#64748b><bold>Freshwater Bull Shark</bold></#64748b>"
+    item-ref: "itemsadder:ggfish:fish_bull_shark"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["PREDATOR", "JUNGLE_MONSTER", "APEX_SHARK"]
+    base-weight: 9
+    min-weight-kg: 16.0
+    max-weight-kg: 62.0
+    length-cm-per-kg: 3.8
+    base-price-per-kg: 55.0
+    base-xp: 225
+    nature: AGGRESSIVE
+    minigame:
+      difficulty: 1.56
+      base-tension-pull: 1.48
+    conditions:
+      zones: ["mirefen_sunken_ruins"]
+      water-types: ["FRESHWATER"]
+      depth-layers: ["MID", "DEEP"]
+      min-depth: 4
+      peak-hours: ["04:00-07:30", "18:00-22:00"]
+      preferred-weathers: ["RAIN", "STORM"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 680.0
+
+  goliath_tigerfish:
+    display-name: "<red><bold>Goliath Tigerfish</bold></red>"
+    item-ref: "itemsadder:ggfish:fish_goliath_tigerfish"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["PREDATOR", "JUNGLE_MONSTER"]
+    base-weight: 8
+    min-weight-kg: 10.0
+    max-weight-kg: 48.0
+    length-cm-per-kg: 4.5
+    base-price-per-kg: 58.0
+    base-xp: 235
+    nature: ERRATIC
+    minigame:
+      difficulty: 1.58
+      base-tension-pull: 1.46
+    conditions:
+      zones: ["mirefen_sunken_ruins"]
+      water-types: ["FRESHWATER"]
+      depth-layers: ["SHALLOW", "MID"]
+      min-depth: 3
+      peak-hours: ["05:00-08:30", "16:30-20:00"]
+      preferred-weathers: ["CLEAR", "RAIN"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 720.0

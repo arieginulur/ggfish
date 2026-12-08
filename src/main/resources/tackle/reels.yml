@@ -1,0 +1,92 @@
+# GGFish Reels — Batch 2 Production Catalog (Permanen & Soulbound; bebas dipasang lintas level Rod)
+reels:
+  starter_spin_1000:
+    display-name: "<gray>Frontier Spin 1000</gray>"
+    item-ref: "itemsadder:ggfish:reel_1000"
+    fallback: "minecraft:iron_nugget"
+    required-level: 1
+    price: 200.0
+    stats:
+      reel-speed: 1.0
+      resilience: 1.0
+      max-drag-kg: 4.5
+    max-durability: 100.0
+    repair-cost-per-point: 0.35
+
+  creek_runner_2000:
+    display-name: "<yellow>Creek Runner 2000</yellow>"
+    item-ref: "itemsadder:ggfish:reel_2000"
+    fallback: "minecraft:iron_nugget"
+    required-level: 4
+    price: 750.0
+    stats:
+      reel-speed: 1.12
+      resilience: 1.10
+      max-drag-kg: 8.0
+    max-durability: 100.0
+    repair-cost-per-point: 1.3
+
+  deepwood_caster_3000:
+    display-name: "<green>Deepwood Caster 3000</green>"
+    item-ref: "itemsadder:ggfish:reel_3000"
+    fallback: "minecraft:iron_ingot"
+    required-level: 8
+    price: 1800.0
+    stats:
+      reel-speed: 1.25
+      resilience: 1.20
+      max-drag-kg: 14.0
+    max-durability: 100.0
+    repair-cost-per-point: 4.0
+
+  reef_master_4000:
+    display-name: "<#38bdf8>Reef Master 4000</#38bdf8>"
+    item-ref: "itemsadder:ggfish:reel_4000"
+    fallback: "minecraft:iron_ingot"
+    required-level: 14
+    price: 6200.0
+    stats:
+      reel-speed: 1.42
+      resilience: 1.34
+      max-drag-kg: 22.0
+    max-durability: 100.0
+    repair-cost-per-point: 9.5
+
+  ironback_pro_5000:
+    display-name: "<aqua>Ironback Pro 5000</aqua>"
+    item-ref: "itemsadder:ggfish:reel_5000"
+    fallback: "minecraft:compass"
+    required-level: 20
+    price: 14000.0
+    stats:
+      reel-speed: 1.60
+      resilience: 1.48
+      max-drag-kg: 34.0
+    max-durability: 100.0
+    repair-cost-per-point: 18.0
+
+  leviathan_drum_8000:
+    display-name: "<dark_aqua><bold>Leviathan Drum 8000</bold></dark_aqua>"
+    item-ref: "itemsadder:ggfish:reel_8000"
+    fallback: "minecraft:compass"
+    required-level: 30
+    price: 32000.0
+    stats:
+      reel-speed: 1.82
+      resilience: 1.68
+      max-drag-kg: 62.0
+    max-durability: 100.0
+    repair-cost-per-point: 35.0
+
+  sovereign_winch_10000:
+    display-name: "<gold><bold>Sovereign Winch 10000</bold></gold>"
+    item-ref: "itemsadder:ggfish:reel_10000"
+    fallback: "minecraft:recovery_compass"
+    required-level: 40
+    price: 56000.0
+    stats:
+      reel-speed: 2.00
+      resilience: 1.85
+      max-drag-kg: 95.0
+    max-durability: 100.0
+    repair-cost-per-point: 55.0

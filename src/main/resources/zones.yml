@@ -1,0 +1,107 @@
+# GGFish Frontier Map Zones — Batch 2 Production (5 Zona Natural)
+# gate-mode: SOFT (open-world default) | HARD (blokir cast di bawah level)
+zones:
+  home_great_lake:
+    display-name: "<green>Home Island — Great Lake</green>"
+    water-type: FRESHWATER
+    gate-mode: SOFT
+    recommended-level: 1
+    require-boat: false
+    open-water-radius: 1
+    require-sky-light: true
+    min-depth: 2
+    max-depth: 20
+    priority: 10
+    matcher:
+      world: "world"
+      worldguard-regions: ["home_great_lake"]
+      cuboids: []
+      radius-points: []
+      biomes: ["RIVER", "PLAINS", "FOREST", "BIRCH_FOREST", "MEADOW"]
+    forecast:
+      peak-weight-bonus: 1.25
+      peak-bite-speed-bonus: 1.35
+
+  deepwood_rivers:
+    display-name: "<dark_green>Deepwood — Forest Rivers</dark_green>"
+    water-type: FRESHWATER
+    gate-mode: SOFT
+    recommended-level: 5
+    require-boat: false
+    open-water-radius: 1
+    require-sky-light: true
+    min-depth: 2
+    max-depth: 16
+    priority: 15
+    matcher:
+      world: "world"
+      worldguard-regions: ["deepwood_rivers"]
+      cuboids: []
+      radius-points: []
+      biomes: ["DARK_FOREST", "TAIGA", "OLD_GROWTH_PINE_TAIGA", "OLD_GROWTH_SPRUCE_TAIGA"]
+    forecast:
+      peak-weight-bonus: 1.25
+      peak-bite-speed-bonus: 1.35
+
+  coastal_bay:
+    display-name: "<aqua>Coastal Bay — Coral Shores</aqua>"
+    water-type: SALTWATER
+    gate-mode: SOFT
+    recommended-level: 10
+    require-boat: false
+    open-water-radius: 1
+    require-sky-light: true
+    min-depth: 2
+    max-depth: 30
+    priority: 18
+    matcher:
+      world: "world"
+      worldguard-regions: ["coastal_bay"]
+      cuboids: []
+      radius-points: []
+      biomes: ["OCEAN", "WARM_OCEAN", "LUKEWARM_OCEAN", "COLD_OCEAN", "BEACH", "STONY_SHORE"]
+    forecast:
+      peak-weight-bonus: 1.30
+      peak-bite-speed-bonus: 1.35
+
+  deep_open_sea:
+    display-name: "<dark_blue>Deep Open Sea</dark_blue>"
+    water-type: SALTWATER
+    gate-mode: SOFT
+    recommended-level: 20
+    require-boat: false
+    open-water-radius: 2
+    require-sky-light: true
+    min-depth: 10
+    max-depth: 80
+    priority: 22
+    matcher:
+      world: "world"
+      worldguard-regions: ["deep_open_sea"]
+      cuboids: []
+      radius-points: []
+      biomes: ["DEEP_OCEAN", "DEEP_COLD_OCEAN", "DEEP_LUKEWARM_OCEAN", "DEEP_FROZEN_OCEAN"]
+    forecast:
+      peak-weight-bonus: 1.40
+      peak-bite-speed-bonus: 1.30
+
+  mirefen_sunken_ruins:
+    display-name: "<dark_green>Mirefen — Sunken Ruins (D4)</dark_green>"
+    water-type: FRESHWATER
+    gate-mode: SOFT
+    recommended-level: 25
+    require-boat: false
+    open-water-radius: 1
+    require-sky-light: true
+    min-depth: 3
+    max-depth: 24
+    priority: 30
+    matcher:
+      world: "world"
+      worldguard-regions: ["mirefen_d4"]
+      cuboids: []
+      radius-points: []
+      biomes: ["SWAMP", "MANGROVE_SWAMP", "JUNGLE", "SPARSE_JUNGLE", "BAMBOO_JUNGLE"]
+    forecast:
+      peak-weight-bonus: 1.35
+      peak-bite-speed-bonus: 1.40

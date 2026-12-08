@@ -1,6 +1,6 @@
 # GGFish Configuration (GukGukCraft Frontier Map)
 # Author: Ardgin
-config-version: 1
+config-version: 6
 
 database:
   host: "127.0.0.1"
@@ -51,7 +51,7 @@ rig:
       MISMATCHED: 1.4
       RISKY: 2.0
   line-snap:
-    overload-grace-seconds: 0.7
+    overload-grace-seconds: 0.95
     low-durability-warn-pct: 20.0
 
 harbour-demand:
@@ -59,6 +59,51 @@ harbour-demand:
   bonus-multiplier: 1.15
   daily-quota-per-harbour: 15
 
+hud:
+  # BOTTOM_ONLY   = Seluruh indikator (Fase, Jarak, Tension Bar, Steer, Drag) menyatu rapi di ActionBar bawah (fixed-width anti-jitter, 0 BossBar)
+  # SPLIT_BOSSBAR = Fase/Jarak/Stamina di BossBar atas + Tension Bar di ActionBar bawah
+  # BOSSBAR_ONLY  = 100% di BossBar atas (0 ActionBar — kebal 100% dari kedap-kedip bentrok plugin ActionBar lain!)
+  minigame-mode: "BOTTOM_ONLY"
+
+starter-gear:
+  # true  = Pemain baru otomatis mendapat 1 set Starter Rig (Bamboo Rod, Spin 1000, Mono 4kg, Hook #8, Earthworm) di Rod Locker
+  # false = Pemain baru mulai kosong (wajib beli di NPC Tackle Shop atau dapat dari Quest NPC via /ggfish giverod)
+  enabled: true
+
+fish-storage:
+  # PHYSICAL = Default GukGukCraft! Ikan masuk Fish Net (sistem berat kg); jika Fish Net penuh / berat ikan
+  #            melebihi Max Single Fish, otomatis overflow sebagai item Ikan Fisik ke Inventory pemain!
+  #            Ikan di Fish Net bisa di-Withdraw ke Inventory (trade/chest) atau di-Deposit balik ke Fish Net.
+  #            Jika Fish Net & Inventory dua-duanya penuh -> otomatis Auto-Release (+35% XP, tidak masuk inv).
+  # VIRTUAL  = 100% virtual di MySQL Fish Net (Hold Fish hanya Flex Mode soulbound).
+  mode: "PHYSICAL"
+  # true = blokir makan mentah, masak di Furnace/Smoker/Campfire, Composter, Craft, Anvil, & kasih makan hewan
+  prevent-vanilla-use: true
+  # true = gunakan model 3D khusus (mis. ggfish:model_megalodon_3d) pada Ikan Fisik jika tersedia di ItemsAdder
+  use-3d-model-when-available: true
+
 discord-webhooks:
+  server-name: "GukGukCraft"
   broadcast-url: ""
+  # Opsional: pisah channel khusus jadwal/notifikasi event (jika kosong, otomatis ikut broadcast-url)
+  events-url: ""
   staff-alerts-url: ""
+  # true = semua event (Otomatis, Musiman, & Manual Admin) diumumkan ke Discord
+  announce-all-events: true
+  # true = kirim pengumuman singkat saat event selesai / dihentikan
+  announce-event-end: true
+
+auraskills:
+  # true = aktifkan integrasi otomatis jika AuraSkills 2.x terpasang di server (soft-depend)
+  enabled: true
+  # Pengali XP GGFish -> Skill FISHING AuraSkills per tangkapan (0.35 = seimbang, tidak bikin cepat max!)
+  xp-multiplier: 0.35
+  # true = hormati multiplier XP server/permission AuraSkills; false = XP murni
+  apply-auraskills-multipliers: true
+  # Sinergi stat LUCK AuraSkills -> bonus Luck GGFish (halus & berbatas agar Rod/Hook GGFish tetap utama)
+  luck-synergy:
+    enabled: true
+    luck-per-stat-point: 0.15
+    max-luck-bonus: 8.0
+  # Jeda sementara ActionBar idle AuraSkills saat duel minigame agar bar tidak kedap-kedip
+  pause-actionbar-during-fight: true

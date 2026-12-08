@@ -5,6 +5,8 @@ import com.zaxxer.hikari.HikariDataSource;
 import org.slf4j.Logger;
 
 import java.sql.Connection;
+import java.sql.PreparedStatement;
+import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.sql.Statement;
 import java.util.List;
@@ -116,6 +118,16 @@ public final class DatabaseManager {
             amount INT NOT NULL DEFAULT 0,
             PRIMARY KEY (player_uuid, bait_id),
             CONSTRAINT fk_baitbag_player FOREIGN KEY (player_uuid) REFERENCES gf_players(uuid) ON DELETE CASCADE
+        ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+        """,
+        """
+        CREATE TABLE IF NOT EXISTS gf_player_tackle_stock (
+            player_uuid CHAR(36) NOT NULL,
+            item_type ENUM('LINE', 'HOOK_LURE') NOT NULL,
+            item_id VARCHAR(64) NOT NULL,
+            amount INT NOT NULL DEFAULT 0,
+            PRIMARY KEY (player_uuid, item_type, item_id),
+            CONSTRAINT fk_tackle_stock_player FOREIGN KEY (player_uuid) REFERENCES gf_players(uuid) ON DELETE CASCADE
         ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
         """,
         """
@@ -242,6 +254,30 @@ public final class DatabaseManager {
             for (String ddl : SCHEMA_DDL) {
                 statement.execute(ddl);
             }
+            ensureIndexExists(connection, "gf_players", "idx_total_caught",
+                "CREATE INDEX idx_total_caught ON gf_players (total_caught DESC)");
+            ensureIndexExists(connection, "gf_players", "idx_total_weight",
+                "CREATE INDEX idx_total_weight ON gf_players (total_weight_caught DESC)");
+            ensureIndexExists(connection, "gf_bestiary", "idx_bestiary_weight",
+                "CREATE INDEX idx_bestiary_weight ON gf_bestiary (player_uuid, max_weight_kg DESC)");
+        }
+    }
+
+    private void ensureIndexExists(Connection conn, String table, String indexName, String createSql) throws SQLException {
+        final String checkSql = """
+            SELECT 1 FROM information_schema.statistics
+            WHERE table_schema = DATABASE() AND table_name = ? AND index_name = ?
+            LIMIT 1
+            """;
+        try (PreparedStatement ps = conn.prepareStatement(checkSql)) {
+            ps.setString(1, table);
+            ps.setString(2, indexName);
+            try (ResultSet rs = ps.executeQuery()) {
+                if (rs.next()) return;
+            }
+        }
+        try (Statement st = conn.createStatement()) {
+            st.execute(createSql);
         }
     }
 

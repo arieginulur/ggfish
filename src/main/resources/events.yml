@@ -1,0 +1,68 @@
+# GGFish Periodic World Events & Seasonal Events
+# Tanpa Hologram & Anti-Spam:
+# - major: false -> Hanya diberitahukan ke pemain yang aktif memancing (atau Settings = ALL)
+# - major: true  -> 1 baris rapi di Global Chat (kecuali Settings = OFF) + Discord Webhook
+# Jalankan manual kapan saja via: /ggfish event start <id>
+events:
+  feeding_frenzy:
+    display-name: "<aqua><bold>Feeding Frenzy</bold></aqua>"
+    type: ACTIVITY_BOOST
+    major: false
+    duration-minutes: 15
+    interval-minutes: 45
+    target-zones: []
+    bite-speed-bonus: 1.35
+    weight-bonus: 1.15
+    unlock-fish: []
+
+  mirefen_migration:
+    display-name: "<dark_green><bold>Mirefen Jungle Migration</bold></dark_green>"
+    type: ACTIVITY_BOOST
+    major: false
+    duration-minutes: 20
+    interval-minutes: 90
+    target-zones: ["mirefen_sunken_ruins"]
+    bite-speed-bonus: 1.40
+    weight-bonus: 1.25
+    unlock-fish: []
+
+  megalodon_hunt:
+    display-name: "<red><bold>MEGALODON HUNT</bold></red>"
+    type: RARE_HUNT
+    major: true
+    duration-minutes: 15
+    interval-minutes: 180
+    # Pusaran air radius 20 blok; max-catches: 1 (rebutan siapa cepat dia dapat!)
+    # Isi spawn-points: ["world,1200,62,-850"] untuk Frontier Map, atau biarkan [] / pakai '/ggfish event start megalodon_hunt here'
+    hunt-radius: 20.0
+    max-catches: 1
+    spawn-points: []
+    target-zones: []
+    bite-speed-bonus: 1.30
+    weight-bonus: 1.25
+    unlock-fish: ["megalodon"]
+
+  deep_sea_apex_hunt:
+    display-name: "<gold><bold>Deep Sea Apex Hunt</bold></gold>"
+    type: RARE_HUNT
+    major: true
+    duration-minutes: 20
+    interval-minutes: 180
+    target-zones: ["deep_open_sea"]
+    bite-speed-bonus: 1.25
+    weight-bonus: 1.30
+    unlock-fish: ["crimson_marlin"]
+
+  kemerdekaan_hunt:
+    display-name: "<red><bold>Dirgahayu</bold></red> <white><bold>Merdeka Hunt</bold></white>"
+    type: SEASONAL
+    major: true
+    duration-minutes: 60
+    interval-minutes: 0
+    # Format MM-DD (kalender Asia/Jakarta)
+    start-date: "08-14"
+    end-date: "08-20"
+    target-zones: []
+    bite-speed-bonus: 1.25
+    weight-bonus: 1.20
+    unlock-fish: ["red_arowana"]

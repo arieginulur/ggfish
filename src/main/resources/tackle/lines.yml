@@ -1,0 +1,97 @@
+# GGFish Lines — Batch 2 Production Catalog (Spool 100m, maks 500m/jenis)
+lines:
+  mono_4kg:
+    display-name: "<white>Monofilament Line 4kg</white>"
+    item-ref: "itemsadder:ggfish:line_mono4"
+    fallback: "minecraft:string"
+    required-level: 1
+    price: 45.0
+    max-durability: 100.0
+    wear-per-catch: 1.5
+    stats:
+      max-load-kg: 4.0
+      tension-tolerance: 1.0
+
+  mono_8kg:
+    display-name: "<yellow>Monofilament Line 8kg</yellow>"
+    item-ref: "itemsadder:ggfish:line_mono8"
+    fallback: "minecraft:string"
+    required-level: 4
+    price: 95.0
+    max-durability: 100.0
+    wear-per-catch: 1.55
+    stats:
+      max-load-kg: 8.0
+      tension-tolerance: 1.07
+
+  fluoro_15kg:
+    display-name: "<aqua>Fluorocarbon Line 15kg</aqua>"
+    item-ref: "itemsadder:ggfish:line_fluoro15"
+    fallback: "minecraft:string"
+    required-level: 7
+    price: 180.0
+    max-durability: 100.0
+    wear-per-catch: 1.6
+    stats:
+      max-load-kg: 15.0
+      tension-tolerance: 1.14
+
+  fluoro_25kg:
+    display-name: "<#38bdf8>Fluorocarbon Line 25kg</#38bdf8>"
+    item-ref: "itemsadder:ggfish:line_fluoro25"
+    fallback: "minecraft:string"
+    required-level: 14
+    price: 290.0
+    max-durability: 100.0
+    wear-per-catch: 1.7
+    stats:
+      max-load-kg: 25.0
+      tension-tolerance: 1.20
+
+  braided_40kg:
+    display-name: "<gold>Braided Kevlar Line 40kg</gold>"
+    item-ref: "itemsadder:ggfish:line_braid40"
+    fallback: "minecraft:lead"
+    required-level: 22
+    price: 420.0
+    max-durability: 100.0
+    wear-per-catch: 1.8
+    stats:
+      max-load-kg: 40.0
+      tension-tolerance: 1.25
+
+  braided_60kg:
+    display-name: "<#fb923c>Heavy Braided Line 60kg</#fb923c>"
+    item-ref: "itemsadder:ggfish:line_braid60"
+    fallback: "minecraft:lead"
+    required-level: 28
+    price: 680.0
+    max-durability: 100.0
+    wear-per-catch: 1.9
+    stats:
+      max-load-kg: 60.0
+      tension-tolerance: 1.32
+
+  titan_braid_80kg:
+    display-name: "<aqua><bold>Titan Braided Line 80kg</bold></aqua>"
+    item-ref: "itemsadder:ggfish:line_titan80"
+    fallback: "minecraft:lead"
+    required-level: 32
+    price: 950.0
+    max-durability: 100.0
+    wear-per-catch: 2.0
+    stats:
+      max-load-kg: 80.0
+      tension-tolerance: 1.38
+
+  abyssal_steel_110kg:
+    display-name: "<light_purple><bold>Abyssal Steel-Braid 110kg</bold></light_purple>"
+    item-ref: "itemsadder:ggfish:line_abyssal110"
+    fallback: "minecraft:lead"
+    required-level: 40
+    price: 1450.0
+    max-durability: 100.0
+    wear-per-catch: 2.1
+    stats:
+      max-load-kg: 110.0
+      tension-tolerance: 1.46

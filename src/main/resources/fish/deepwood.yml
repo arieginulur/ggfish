@@ -1,0 +1,291 @@
+# GGFish Species — Deepwood: Forest Rivers (10 Spesies Natural, Lv 5–18)
+fish:
+  rainbow_trout:
+    display-name: "<aqua>Rainbow Trout</aqua>"
+    item-ref: "itemsadder:ggfish:fish_rainbow_trout"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["FRESHWATER_COMMON", "TROUT", "PREDATOR"]
+    base-weight: 36
+    min-weight-kg: 0.6
+    max-weight-kg: 5.2
+    length-cm-per-kg: 13.0
+    base-price-per-kg: 26.0
+    base-xp: 48
+    nature: STEADY
+    minigame:
+      difficulty: 1.08
+      base-tension-pull: 1.02
+    conditions:
+      zones: ["deepwood_rivers", "home_great_lake"]
+      water-types: ["FRESHWATER"]
+      depth-layers: ["SHALLOW", "MID"]
+      min-depth: 2
+      peak-hours: ["05:00-09:00", "16:00-19:00"]
+      preferred-weathers: ["CLEAR", "RAIN"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 220.0
+
+  northern_pike:
+    display-name: "<dark_green>Northern Pike</dark_green>"
+    item-ref: "itemsadder:ggfish:fish_northern_pike"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["PREDATOR", "PIKE", "FRESHWATER_COMMON"]
+    base-weight: 24
+    min-weight-kg: 1.8
+    max-weight-kg: 14.0
+    length-cm-per-kg: 8.5
+    base-price-per-kg: 32.0
+    base-xp: 75
+    nature: AGGRESSIVE
+    minigame:
+      difficulty: 1.20
+      base-tension-pull: 1.15
+    conditions:
+      zones: ["deepwood_rivers"]
+      water-types: ["FRESHWATER"]
+      depth-layers: ["MID", "DEEP"]
+      min-depth: 3
+      peak-hours: ["06:00-10:00", "17:00-20:00"]
+      preferred-weathers: ["CLEAR", "RAIN"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 320.0
+
+  channel_catfish:
+    display-name: "<gray>Channel Catfish</gray>"
+    item-ref: "itemsadder:ggfish:fish_channel_catfish"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["FRESHWATER_COMMON", "BOTTOM_FEEDER", "CATFISH"]
+    base-weight: 30
+    min-weight-kg: 0.9
+    max-weight-kg: 8.5
+    length-cm-per-kg: 9.5
+    base-price-per-kg: 26.0
+    base-xp: 52
+    nature: HEAVY
+    minigame:
+      difficulty: 1.06
+      base-tension-pull: 1.05
+    conditions:
+      zones: ["home_great_lake", "deepwood_rivers"]
+      water-types: ["FRESHWATER"]
+      depth-layers: ["MID", "DEEP"]
+      min-depth: 3
+      peak-hours: ["18:00-23:00", "00:00-05:00"]
+      preferred-weathers: ["RAIN", "STORM"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 240.0
+
+  brown_trout:
+    display-name: "<#b45309>Brown Trout</#b45309>"
+    item-ref: "itemsadder:ggfish:fish_brown_trout"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["TROUT", "PREDATOR", "FRESHWATER_COMMON"]
+    base-weight: 32
+    min-weight-kg: 0.8
+    max-weight-kg: 6.5
+    length-cm-per-kg: 12.0
+    base-price-per-kg: 28.0
+    base-xp: 56
+    nature: STEADY
+    minigame:
+      difficulty: 1.12
+      base-tension-pull: 1.06
+    conditions:
+      zones: ["deepwood_rivers"]
+      water-types: ["FRESHWATER"]
+      depth-layers: ["SHALLOW", "MID"]
+      min-depth: 2
+      peak-hours: ["05:00-08:30", "17:00-20:30"]
+      preferred-weathers: ["RAIN", "STORM"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 250.0
+
+  brook_trout:
+    display-name: "<#2dd4bf>Brook Trout</#2dd4bf>"
+    item-ref: "itemsadder:ggfish:fish_brook_trout"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["TROUT", "SURFACE_HUNTER"]
+    base-weight: 30
+    min-weight-kg: 0.4
+    max-weight-kg: 3.6
+    length-cm-per-kg: 14.5
+    base-price-per-kg: 27.0
+    base-xp: 46
+    nature: ERRATIC
+    minigame:
+      difficulty: 1.05
+      base-tension-pull: 1.00
+    conditions:
+      zones: ["deepwood_rivers"]
+      water-types: ["FRESHWATER"]
+      depth-layers: ["SHALLOW"]
+      min-depth: 2
+      peak-hours: ["06:00-10:00", "16:00-19:00"]
+      preferred-weathers: ["CLEAR"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 210.0
+
+  walleye:
+    display-name: "<yellow>Golden Walleye</yellow>"
+    item-ref: "itemsadder:ggfish:fish_walleye"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["PREDATOR", "BOTTOM_FEEDER"]
+    base-weight: 26
+    min-weight-kg: 0.9
+    max-weight-kg: 7.2
+    length-cm-per-kg: 11.0
+    base-price-per-kg: 30.0
+    base-xp: 62
+    nature: STEADY
+    minigame:
+      difficulty: 1.14
+      base-tension-pull: 1.10
+    conditions:
+      zones: ["deepwood_rivers"]
+      water-types: ["FRESHWATER"]
+      depth-layers: ["MID", "DEEP"]
+      min-depth: 3
+      peak-hours: ["19:00-23:59", "00:00-05:00"]
+      preferred-weathers: ["RAIN", "STORM"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 260.0
+
+  chinook_salmon:
+    display-name: "<#fb7185>Chinook King Salmon</#fb7185>"
+    item-ref: "itemsadder:ggfish:fish_chinook_salmon"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["TROUT", "PREDATOR"]
+    base-weight: 18
+    min-weight-kg: 3.5
+    max-weight-kg: 19.5
+    length-cm-per-kg: 6.8
+    base-price-per-kg: 36.0
+    base-xp: 98
+    nature: AGGRESSIVE
+    minigame:
+      difficulty: 1.28
+      base-tension-pull: 1.22
+    conditions:
+      zones: ["deepwood_rivers"]
+      water-types: ["FRESHWATER"]
+      depth-layers: ["MID", "DEEP"]
+      min-depth: 3
+      peak-hours: ["05:00-09:00", "16:00-20:00"]
+      preferred-weathers: ["CLEAR", "RAIN"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 380.0
+
+  muskellunge:
+    display-name: "<#4ade80>Forest Muskellunge</#4ade80>"
+    item-ref: "itemsadder:ggfish:fish_muskellunge"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["PREDATOR", "PIKE"]
+    base-weight: 14
+    min-weight-kg: 4.0
+    max-weight-kg: 22.0
+    length-cm-per-kg: 6.5
+    base-price-per-kg: 39.0
+    base-xp: 115
+    nature: AGGRESSIVE
+    minigame:
+      difficulty: 1.32
+      base-tension-pull: 1.25
+    conditions:
+      zones: ["deepwood_rivers"]
+      water-types: ["FRESHWATER"]
+      depth-layers: ["MID", "DEEP"]
+      min-depth: 3
+      peak-hours: ["06:00-09:30", "17:00-21:00"]
+      preferred-weathers: ["RAIN", "STORM"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 420.0
+
+  silver_arowana:
+    display-name: "<white>Silver Arowana</white>"
+    item-ref: "itemsadder:ggfish:fish_silver_arowana"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["PREDATOR", "SURFACE_HUNTER"]
+    base-weight: 15
+    min-weight-kg: 1.5
+    max-weight-kg: 9.0
+    length-cm-per-kg: 10.5
+    base-price-per-kg: 37.0
+    base-xp: 86
+    nature: ERRATIC
+    minigame:
+      difficulty: 1.24
+      base-tension-pull: 1.16
+    conditions:
+      zones: ["deepwood_rivers", "mirefen_sunken_ruins"]
+      water-types: ["FRESHWATER"]
+      depth-layers: ["SHALLOW"]
+      min-depth: 2
+      peak-hours: ["05:00-08:00", "18:00-21:00"]
+      preferred-weathers: ["CLEAR", "RAIN"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 350.0
+
+  river_sturgeon:
+    display-name: "<#94a3b8><bold>Ancient River Sturgeon</bold></#94a3b8>"
+    item-ref: "itemsadder:ggfish:fish_river_sturgeon"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["BOTTOM_FEEDER", "CATFISH"]
+    base-weight: 9
+    min-weight-kg: 6.5
+    max-weight-kg: 30.0
+    length-cm-per-kg: 5.8
+    base-price-per-kg: 44.0
+    base-xp: 145
+    nature: HEAVY
+    minigame:
+      difficulty: 1.36
+      base-tension-pull: 1.30
+    conditions:
+      zones: ["deepwood_rivers"]
+      water-types: ["FRESHWATER"]
+      depth-layers: ["DEEP"]
+      min-depth: 4
+      peak-hours: ["20:00-23:59", "00:00-05:00"]
+      preferred-weathers: ["RAIN", "STORM"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 480.0

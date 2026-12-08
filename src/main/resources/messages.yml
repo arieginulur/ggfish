@@ -1,0 +1,86 @@
+# GukGukCraft-CustomFishing Messages (Adventure MiniMessage)
+# Placeholder <prefix> otomatis tersedia di semua pesan.
+messages-version: 10
+
+prefix: "<gradient:#00b4db:#0083b0><bold>GGFish</bold></gradient> <dark_gray>»</dark_gray> "
+
+general:
+  no-permission: "<prefix><red>Kamu tidak memiliki izin untuk menjalankan perintah ini.</red>"
+  player-only: "<prefix><red>Perintah ini hanya dapat dijalankan oleh pemain.</red>"
+  profile-loading: "<prefix><yellow>Profil memancing kamu sedang dimuat dari database, coba sebentar lagi...</yellow>"
+  reloaded: "<prefix><green>Konfigurasi berhasil dimuat ulang dalam <white><ms>ms</white>!</green> <gray>(<summary>)</gray>"
+  reloaded-with-issues: "<prefix><yellow>Reload selesai dalam <white><ms>ms</white> dengan <red><errors> error</red> & <gold><warnings> warning</gold>. Cek console.</yellow>"
+  reload-failed: "<prefix><red>Gagal memuat ulang konfigurasi: <white><reason></white></red>"
+  info-header: "<prefix><aqua>GukGukCraft-CustomFishing v<version></aqua> <gray>— Konten aktif:</gray> <white><summary></white>"
+
+rig:
+  equipped: "<prefix><green>Alat Pancing <white>(Rig #<slot>)</white> telah dipasang ke inventory kamu!</green>"
+  updated: "<prefix><green>Alat Pancing di inventory diperbarui sesuai <white>Rig #<slot></white>.</green>"
+  unequipped: "<prefix><gold>Alat Pancing disimpan kembali. Rod & Reel tetap aman di Rod Locker.</gold>"
+  not-equipped: "<prefix><gray>Kamu tidak sedang menyimpan Rod aktif di inventory.</gray>"
+  no-rod-selected: "<prefix><red>Pilih Rod terlebih dahulu di Workbench sebelum Equip.</red>"
+  inventory-full: "<prefix><red>Inventory penuh! Kosongkan minimal 1 slot untuk Equip Rod.</red>"
+  cannot-drop-rod: "<prefix><yellow>Rod ini bersifat Soulbound! Gunakan <white>/fish</white> → <gold>Unequip</gold> untuk menyimpannya.</yellow>"
+  not-ready-to-cast: "<prefix><red>Rig belum siap lempar:</red> <gray><reason></gray>"
+
+zone:
+  blocked: "<prefix><red>Tidak bisa memancing di sini:</red> <gray><reason></gray>"
+  soft-gate-warn: "<prefix><gold>⚠ Zona ini direkomendasikan untuk Fishing Lv <lvl>+ — risiko Line Snap tinggi!</gold>"
+
+progression:
+  level-up: "<prefix><gold><bold>LEVEL UP!</bold></gold> <yellow>Fishing Level kamu sekarang <white>Lv <level></white>!</yellow>"
+
+minigame:
+  too-early: "<prefix><yellow>Terlalu cepat! Tunggu hingga bobber tenggelam (<gold>STRIKE!</gold>).</yellow>"
+  missed-strike: "<prefix><gray>Gigitan terlepas — terlalu lambat melakukan Hook-Set.</gray>"
+  perfect-hook: "<prefix><aqua><bold>★ PERFECT HOOK-SET!</bold></aqua> <gray>(Stamina awal ikan -15%)</gray>"
+  no-matching-fish: "<prefix><yellow>Tidak ada ikan yang cocok dengan kombinasi Zona / Depth / Hook / Bait ini.</yellow>"
+  line-snap: "<prefix><red><bold>LINE SNAP!</bold></red> <gray>Senar & Hook/Lure putus akibat Overload. Rod & Reel tetap aman!</gray>"
+  fish-escaped: "<prefix><yellow>Fish Escaped!</yellow> <gray>Senar terlalu kendur — ikan berhasil meloloskan diri.</gray>"
+
+fishnet:
+  hold-equipped: "<prefix><aqua>Ikan dipegang di tangan (Flex Mode)! Tekan [Q] atau lempar pancing untuk mengembalikannya.</aqua>"
+  hold-inventory-full: "<prefix><red>Inventory penuh! Kosongkan 1 slot untuk memegang ikan.</red>"
+  hold-returned: "<prefix><aqua>Ikan dikembalikan dengan aman ke Fish Net.</aqua>"
+  manual-released: "<prefix><gray>Ikan dilepas kembali ke perairan untuk mengosongkan Fish Net.</gray>"
+
+# Judul GUI:
+# - bedrock: selalu dipakai untuk pemain Bedrock (teks bersih, tanpa glyph negative-space)
+# - java: opsional untuk custom GUI texture glyph ItemsAdder (kosongkan untuk memakai teks bersih)
+gui-titles:
+  main-menu:
+    bedrock: "<dark_aqua><bold>GGFish Menu</bold></dark_aqua>"
+    java: ""
+  workbench:
+    bedrock: "<dark_aqua><bold>Rig Workbench & Rod Locker</bold></dark_aqua>"
+    java: ""
+  fish-net:
+    bedrock: "<dark_aqua><bold>Fish Net</bold></dark_aqua>"
+    java: ""
+  bait-bag:
+    bedrock: "<dark_aqua><bold>Bait Bag</bold></dark_aqua>"
+    java: ""
+  settings:
+    bedrock: "<dark_aqua><bold>Fishing Settings</bold></dark_aqua>"
+    java: ""
+  forecast:
+    bedrock: "<dark_aqua><bold>Fishing Forecast & Events</bold></dark_aqua>"
+    java: ""
+  bestiary:
+    bedrock: "<gold><bold>Bestiary & Global Records</bold></gold>"
+    java: ""
+  missions:
+    bedrock: "<green><bold>Zone Missions</bold></green>"
+    java: ""
+  profile:
+    bedrock: "<light_purple><bold>Profile & Badges</bold></light_purple>"
+    java: ""
+  npc-tackle:
+    bedrock: "<dark_aqua><bold>NPC Tackle & Repair</bold></dark_aqua>"
+    java: ""
+  npc-merchant:
+    bedrock: "<dark_aqua><bold>NPC Fish Merchant</bold></dark_aqua>"
+    java: ""
+  npc-trophy:
+    bedrock: "<gold><bold>NPC Trophy & Taxidermy</bold></gold>"
+    java: ""

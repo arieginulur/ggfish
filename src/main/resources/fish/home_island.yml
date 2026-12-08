@@ -1,0 +1,291 @@
+# GGFish Species — Home Island: Great Lake (10 Spesies Natural, Lv 1–7)
+fish:
+  bluegill:
+    display-name: "<yellow>Bluegill</yellow>"
+    item-ref: "itemsadder:ggfish:fish_bluegill"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["FRESHWATER_COMMON", "PEACEFUL"]
+    base-weight: 50
+    min-weight-kg: 0.15
+    max-weight-kg: 1.4
+    length-cm-per-kg: 22.0
+    base-price-per-kg: 18.0
+    base-xp: 24
+    nature: CALM
+    minigame:
+      difficulty: 0.80
+      base-tension-pull: 0.80
+    conditions:
+      zones: ["home_great_lake"]
+      water-types: ["FRESHWATER"]
+      depth-layers: ["SHALLOW", "MID"]
+      min-depth: 2
+      peak-hours: ["06:00-10:00", "16:00-19:00"]
+      preferred-weathers: ["CLEAR", "RAIN"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 150.0
+
+  common_carp:
+    display-name: "<gold>Common Carp</gold>"
+    item-ref: "itemsadder:ggfish:fish_common_carp"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["FRESHWATER_COMMON", "CARP", "BOTTOM_FEEDER"]
+    base-weight: 42
+    min-weight-kg: 0.5
+    max-weight-kg: 4.5
+    length-cm-per-kg: 12.5
+    base-price-per-kg: 20.0
+    base-xp: 32
+    nature: HEAVY
+    minigame:
+      difficulty: 0.92
+      base-tension-pull: 0.92
+    conditions:
+      zones: ["home_great_lake", "deepwood_rivers"]
+      water-types: ["FRESHWATER"]
+      depth-layers: ["SHALLOW", "MID", "DEEP"]
+      min-depth: 2
+      peak-hours: ["05:00-09:00", "17:00-20:00"]
+      preferred-weathers: ["CLEAR", "RAIN"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 180.0
+
+  largemouth_bass:
+    display-name: "<green>Largemouth Bass</green>"
+    item-ref: "itemsadder:ggfish:fish_largemouth_bass"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["FRESHWATER_COMMON", "PREDATOR", "BASS", "SURFACE_HUNTER"]
+    base-weight: 34
+    min-weight-kg: 0.4
+    max-weight-kg: 3.8
+    length-cm-per-kg: 14.0
+    base-price-per-kg: 24.0
+    base-xp: 38
+    nature: STEADY
+    minigame:
+      difficulty: 1.00
+      base-tension-pull: 0.96
+    conditions:
+      zones: ["home_great_lake", "deepwood_rivers"]
+      water-types: ["FRESHWATER"]
+      depth-layers: ["SHALLOW", "MID"]
+      min-depth: 2
+      peak-hours: ["05:00-08:00", "17:00-20:00"]
+      preferred-weathers: ["CLEAR"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 200.0
+
+  yellow_perch:
+    display-name: "<#facc15>Yellow Perch</#facc15>"
+    item-ref: "itemsadder:ggfish:fish_yellow_perch"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["FRESHWATER_COMMON", "PREDATOR"]
+    base-weight: 44
+    min-weight-kg: 0.2
+    max-weight-kg: 1.6
+    length-cm-per-kg: 20.0
+    base-price-per-kg: 19.0
+    base-xp: 26
+    nature: STEADY
+    minigame:
+      difficulty: 0.85
+      base-tension-pull: 0.84
+    conditions:
+      zones: ["home_great_lake", "deepwood_rivers"]
+      water-types: ["FRESHWATER"]
+      depth-layers: ["SHALLOW", "MID"]
+      min-depth: 2
+      peak-hours: ["07:00-11:00", "15:00-18:00"]
+      preferred-weathers: ["CLEAR", "RAIN"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 150.0
+
+  crucian_carp:
+    display-name: "<#d97706>Crucian Carp</#d97706>"
+    item-ref: "itemsadder:ggfish:fish_crucian_carp"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["FRESHWATER_COMMON", "CARP", "PEACEFUL"]
+    base-weight: 40
+    min-weight-kg: 0.25
+    max-weight-kg: 2.2
+    length-cm-per-kg: 16.5
+    base-price-per-kg: 19.5
+    base-xp: 28
+    nature: CALM
+    minigame:
+      difficulty: 0.84
+      base-tension-pull: 0.85
+    conditions:
+      zones: ["home_great_lake"]
+      water-types: ["FRESHWATER"]
+      depth-layers: ["SHALLOW", "MID"]
+      min-depth: 2
+      peak-hours: ["05:00-09:00", "16:00-19:00"]
+      preferred-weathers: ["CLEAR"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 160.0
+
+  pumpkinseed_sunfish:
+    display-name: "<#fb923c>Pumpkinseed Sunfish</#fb923c>"
+    item-ref: "itemsadder:ggfish:fish_sunfish"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["FRESHWATER_COMMON", "PEACEFUL", "SURFACE_HUNTER"]
+    base-weight: 38
+    min-weight-kg: 0.15
+    max-weight-kg: 1.1
+    length-cm-per-kg: 23.0
+    base-price-per-kg: 21.0
+    base-xp: 25
+    nature: ERRATIC
+    minigame:
+      difficulty: 0.86
+      base-tension-pull: 0.82
+    conditions:
+      zones: ["home_great_lake"]
+      water-types: ["FRESHWATER"]
+      depth-layers: ["SHALLOW"]
+      min-depth: 2
+      peak-hours: ["09:00-15:00"]
+      preferred-weathers: ["CLEAR"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 150.0
+
+  nile_tilapia:
+    display-name: "<gray>Nile Tilapia</gray>"
+    item-ref: "itemsadder:ggfish:fish_tilapia"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["FRESHWATER_COMMON", "PEACEFUL"]
+    base-weight: 36
+    min-weight-kg: 0.4
+    max-weight-kg: 3.4
+    length-cm-per-kg: 14.5
+    base-price-per-kg: 21.5
+    base-xp: 31
+    nature: STEADY
+    minigame:
+      difficulty: 0.90
+      base-tension-pull: 0.90
+    conditions:
+      zones: ["home_great_lake"]
+      water-types: ["FRESHWATER"]
+      depth-layers: ["SHALLOW", "MID"]
+      min-depth: 2
+      peak-hours: ["06:00-11:00", "15:00-19:00"]
+      preferred-weathers: ["CLEAR", "RAIN"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 170.0
+
+  river_loach:
+    display-name: "<#a3e635>Spotted River Loach</#a3e635>"
+    item-ref: "itemsadder:ggfish:fish_loach"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["FRESHWATER_COMMON", "BOTTOM_FEEDER"]
+    base-weight: 28
+    min-weight-kg: 0.2
+    max-weight-kg: 1.5
+    length-cm-per-kg: 24.0
+    base-price-per-kg: 23.0
+    base-xp: 30
+    nature: ERRATIC
+    minigame:
+      difficulty: 0.92
+      base-tension-pull: 0.88
+    conditions:
+      zones: ["home_great_lake", "deepwood_rivers"]
+      water-types: ["FRESHWATER"]
+      depth-layers: ["MID", "DEEP"]
+      min-depth: 2
+      peak-hours: ["19:00-23:00", "00:00-05:00"]
+      preferred-weathers: ["RAIN", "STORM"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 165.0
+
+  freshwater_eel:
+    display-name: "<dark_gray>Freshwater Eel</dark_gray>"
+    item-ref: "itemsadder:ggfish:fish_freshwater_eel"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["BOTTOM_FEEDER", "PREDATOR", "FRESHWATER_COMMON"]
+    base-weight: 20
+    min-weight-kg: 0.6
+    max-weight-kg: 4.8
+    length-cm-per-kg: 28.0
+    base-price-per-kg: 28.0
+    base-xp: 44
+    nature: ERRATIC
+    minigame:
+      difficulty: 1.04
+      base-tension-pull: 0.98
+    conditions:
+      zones: ["home_great_lake", "deepwood_rivers"]
+      water-types: ["FRESHWATER"]
+      depth-layers: ["DEEP"]
+      min-depth: 3
+      peak-hours: ["20:00-23:59", "00:00-04:30"]
+      preferred-weathers: ["RAIN", "STORM"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 220.0
+
+  golden_carp:
+    display-name: "<gold><bold>Golden Mirror Carp</bold></gold>"
+    item-ref: "itemsadder:ggfish:fish_golden_carp"
+    fallback: "minecraft:nautilus_shell"
+    event-only: false
+    tags: ["CARP", "BOTTOM_FEEDER", "FRESHWATER_COMMON"]
+    base-weight: 10
+    min-weight-kg: 1.2
+    max-weight-kg: 7.5
+    length-cm-per-kg: 11.5
+    base-price-per-kg: 38.0
+    base-xp: 68
+    nature: HEAVY
+    minigame:
+      difficulty: 1.12
+      base-tension-pull: 1.08
+    conditions:
+      zones: ["home_great_lake"]
+      water-types: ["FRESHWATER"]
+      depth-layers: ["MID", "DEEP"]
+      min-depth: 3
+      peak-hours: ["05:00-07:30", "17:30-20:00"]
+      preferred-weathers: ["CLEAR", "RAIN"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 320.0

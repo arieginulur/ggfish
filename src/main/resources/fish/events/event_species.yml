@@ -1,0 +1,93 @@
+# GGFish Event-Only Species (muncul di tab Bestiary EVT; tidak mengganggu progres 100% Bestiary Reguler)
+fish:
+  megalodon:
+    display-name: "<red><bold>Ancient Megalodon</bold></red>"
+    item-ref: "itemsadder:ggfish:fish_megalodon"
+    fallback: "minecraft:nautilus_shell"
+    event-only: true
+    tags: ["PREDATOR", "DEEP_SEA", "APEX_SHARK", "EVENT_RARE"]
+    # Peluang gigitan langka (~8-14% di dalam Hunt Vortex -> rebutan tegang, bukan dapat instan!)
+    base-weight: 4
+    min-weight-kg: 55.0
+    max-weight-kg: 145.0
+    length-cm-per-kg: 4.5
+    base-price-per-kg: 85.0
+    base-xp: 450
+    nature: AGGRESSIVE
+    minigame:
+      difficulty: 1.85
+      base-tension-pull: 1.65
+    conditions:
+      zones: []
+      water-types: []
+      depth-layers: ["MID", "DEEP"]
+      min-depth: 4
+      peak-hours: []
+      preferred-weathers: ["RAIN", "STORM"]
+      # Syarat Tactical Gear & Umpan Khusus Apex:
+      required-hooks: ["hook_size_4_0", "hook_size_8_0", "lure_jungle_crankbait", "lure_abyssal_squid"]
+      required-baits: ["cut_squid", "shark_chum"]
+      min-rod-load-kg: 35.0
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:model_megalodon_3d"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 1500.0
+
+  red_arowana:
+    display-name: "<red><bold>Super Red Arowana</bold></red>"
+    item-ref: "itemsadder:ggfish:fish_arapaima"
+    fallback: "minecraft:nautilus_shell"
+    event-only: true
+    tags: ["PREDATOR", "FRESHWATER_COMMON", "EVENT_RARE"]
+    base-weight: 22
+    min-weight-kg: 2.5
+    max-weight-kg: 12.0
+    length-cm-per-kg: 9.0
+    base-price-per-kg: 65.0
+    base-xp: 180
+    nature: ERRATIC
+    minigame:
+      difficulty: 1.30
+      base-tension-pull: 1.22
+    conditions:
+      zones: []
+      water-types: ["FRESHWATER"]
+      depth-layers: ["SHALLOW", "MID"]
+      min-depth: 2
+      peak-hours: []
+      preferred-weathers: ["CLEAR", "RAIN"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 500.0
+
+  crimson_marlin:
+    display-name: "<light_purple><bold>Crimson Emperor Marlin</bold></light_purple>"
+    item-ref: "itemsadder:ggfish:fish_blue_marlin"
+    fallback: "minecraft:nautilus_shell"
+    event-only: true
+    tags: ["PREDATOR", "DEEP_SEA", "EVENT_RARE"]
+    base-weight: 18
+    min-weight-kg: 28.0
+    max-weight-kg: 110.0
+    length-cm-per-kg: 2.5
+    base-price-per-kg: 78.0
+    base-xp: 320
+    nature: AGGRESSIVE
+    minigame:
+      difficulty: 1.65
+      base-tension-pull: 1.52
+    conditions:
+      zones: ["deep_open_sea"]
+      water-types: ["SALTWATER"]
+      depth-layers: ["MID", "DEEP"]
+      min-depth: 10
+      peak-hours: []
+      preferred-weathers: ["CLEAR", "RAIN", "STORM"]
+    trophy-trade:
+      min-tier: TROPHY
+      reward-item-ref: "itemsadder:ggfish:trophy_plaque"
+      reward-fallback: "minecraft:oak_sign"
+      trade-fee: 950.0

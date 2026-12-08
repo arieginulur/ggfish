@@ -1,0 +1,199 @@
+# GGFish Standard Hooks (wajib Bait, tanpa durability) & Lures (tanpa Bait, dengan durability) — Batch 2
+hooks:
+  hook_size_8:
+    type: STANDARD_HOOK
+    display-name: "<gray>Standard Hook #8</gray>"
+    item-ref: "itemsadder:ggfish:hook_8"
+    fallback: "minecraft:tripwire_hook"
+    required-level: 1
+    price: 20.0
+    stats:
+      min-fish-weight-kg: 0.1
+      max-fish-weight-kg: 4.5
+      lure-speed: 1.0
+      luck: 0.0
+
+  hook_size_4:
+    type: STANDARD_HOOK
+    display-name: "<green>Standard Hook #4</green>"
+    item-ref: "itemsadder:ggfish:hook_4"
+    fallback: "minecraft:tripwire_hook"
+    required-level: 3
+    price: 38.0
+    stats:
+      min-fish-weight-kg: 0.4
+      max-fish-weight-kg: 9.5
+      lure-speed: 1.02
+      luck: 1.5
+
+  hook_size_1_0:
+    type: STANDARD_HOOK
+    display-name: "<white>Standard Hook #1/0</white>"
+    item-ref: "itemsadder:ggfish:hook_1_0"
+    fallback: "minecraft:tripwire_hook"
+    required-level: 6
+    price: 60.0
+    stats:
+      min-fish-weight-kg: 1.2
+      max-fish-weight-kg: 20.0
+      lure-speed: 1.05
+      luck: 3.0
+
+  hook_size_2_0:
+    type: STANDARD_HOOK
+    display-name: "<aqua>Predator Hook #2/0</aqua>"
+    item-ref: "itemsadder:ggfish:hook_2_0"
+    fallback: "minecraft:tripwire_hook"
+    required-level: 12
+    price: 105.0
+    stats:
+      min-fish-weight-kg: 2.5
+      max-fish-weight-kg: 42.0
+      lure-speed: 1.06
+      luck: 5.0
+
+  hook_size_4_0:
+    type: STANDARD_HOOK
+    display-name: "<gold>Heavy Hook #4/0</gold>"
+    item-ref: "itemsadder:ggfish:hook_4_0"
+    fallback: "minecraft:tripwire_hook"
+    required-level: 20
+    price: 150.0
+    stats:
+      min-fish-weight-kg: 5.0
+      max-fish-weight-kg: 160.0
+      lure-speed: 1.08
+      luck: 7.0
+
+  hook_size_8_0:
+    type: STANDARD_HOOK
+    display-name: "<red><bold>Apex Titan Hook #8/0</bold></red>"
+    item-ref: "itemsadder:ggfish:hook_8_0"
+    fallback: "minecraft:tripwire_hook"
+    required-level: 32
+    price: 320.0
+    stats:
+      min-fish-weight-kg: 15.0
+      max-fish-weight-kg: 260.0
+      lure-speed: 1.12
+      luck: 11.0
+
+  # --- LURES (Tanpa Bait, Active Retrieve Ambush!) ---
+  lure_topwater_spoon:
+    type: LURE
+    display-name: "<yellow>Topwater Spoon #4</yellow>"
+    item-ref: "itemsadder:ggfish:lure_spoon"
+    fallback: "minecraft:gold_nugget"
+    bobber-display-ref: "itemsadder:ggfish:lure_spoon"
+    required-level: 5
+    price: 140.0
+    max-durability: 100.0
+    wear-per-catch: 1.6
+    stats:
+      min-fish-weight-kg: 0.4
+      max-fish-weight-kg: 8.5
+      lure-speed: 1.14
+      luck: 5.0
+    target-tags: ["PREDATOR", "TROUT", "BASS", "COASTAL"]
+
+  lure_river_spinner:
+    type: LURE
+    display-name: "<aqua>River Spinner #1/0</aqua>"
+    item-ref: "itemsadder:ggfish:lure_spinner"
+    fallback: "minecraft:prismarine_shard"
+    bobber-display-ref: "itemsadder:ggfish:lure_spinner"
+    required-level: 10
+    price: 280.0
+    max-durability: 100.0
+    wear-per-catch: 1.8
+    stats:
+      min-fish-weight-kg: 1.0
+      max-fish-weight-kg: 22.0
+      lure-speed: 1.20
+      luck: 8.0
+    target-tags: ["PREDATOR", "TROUT", "BASS", "PIKE"]
+
+  lure_swamp_popper:
+    type: LURE
+    display-name: "<green>Swamp Frog Popper #2/0</green>"
+    item-ref: "itemsadder:ggfish:lure_popper"
+    fallback: "minecraft:slime_ball"
+    bobber-display-ref: "itemsadder:ggfish:lure_popper"
+    required-level: 15
+    price: 410.0
+    max-durability: 100.0
+    wear-per-catch: 1.85
+    stats:
+      min-fish-weight-kg: 2.0
+      max-fish-weight-kg: 38.0
+      lure-speed: 1.24
+      luck: 10.5
+    target-tags: ["PREDATOR", "JUNGLE_MONSTER", "BASS", "SURFACE_HUNTER"]
+
+  lure_coastal_jig:
+    type: LURE
+    display-name: "<#38bdf8>Coastal Metal Jig #3/0</#38bdf8>"
+    item-ref: "itemsadder:ggfish:lure_jig"
+    fallback: "minecraft:prismarine_crystals"
+    bobber-display-ref: "itemsadder:ggfish:lure_jig"
+    required-level: 18
+    price: 520.0
+    max-durability: 100.0
+    wear-per-catch: 1.9
+    stats:
+      min-fish-weight-kg: 3.0
+      max-fish-weight-kg: 65.0
+      lure-speed: 1.26
+      luck: 12.0
+    target-tags: ["COASTAL", "SALTWATER_COMMON", "PREDATOR", "DEEP_SEA"]
+
+  lure_jungle_crankbait:
+    type: LURE
+    display-name: "<gold>Jungle Crankbait #4/0</gold>"
+    item-ref: "itemsadder:ggfish:lure_crankbait"
+    fallback: "minecraft:tropical_fish"
+    bobber-display-ref: "itemsadder:ggfish:lure_crankbait"
+    required-level: 24
+    price: 650.0
+    max-durability: 100.0
+    wear-per-catch: 2.0
+    stats:
+      min-fish-weight-kg: 6.0
+      max-fish-weight-kg: 160.0
+      lure-speed: 1.30
+      luck: 15.0
+    target-tags: ["PREDATOR", "JUNGLE_MONSTER", "DEEP_SEA"]
+
+  lure_deep_diver:
+    type: LURE
+    display-name: "<blue>Deep Diver Minnow #6/0</blue>"
+    item-ref: "itemsadder:ggfish:lure_diver"
+    fallback: "minecraft:tropical_fish"
+    bobber-display-ref: "itemsadder:ggfish:lure_diver"
+    required-level: 30
+    price: 980.0
+    max-durability: 100.0
+    wear-per-catch: 2.1
+    stats:
+      min-fish-weight-kg: 12.0
+      max-fish-weight-kg: 190.0
+      lure-speed: 1.35
+      luck: 17.5
+    target-tags: ["DEEP_SEA", "PREDATOR", "MARLIN", "TUNA"]
+
+  lure_abyssal_squid:
+    type: LURE
+    display-name: "<light_purple><bold>Abyssal Squid Lure #8/0</bold></light_purple>"
+    item-ref: "itemsadder:ggfish:lure_abyssal_squid"
+    fallback: "minecraft:amethyst_shard"
+    bobber-display-ref: "itemsadder:ggfish:lure_abyssal_squid"
+    required-level: 36
+    price: 1550.0
+    max-durability: 100.0
+    wear-per-catch: 2.2
+    stats:
+      min-fish-weight-kg: 20.0
+      max-fish-weight-kg: 260.0
+      lure-speed: 1.40
+      luck: 21.0
+    target-tags: ["APEX_SHARK", "DEEP_SEA", "PREDATOR", "EVENT_RARE"]
